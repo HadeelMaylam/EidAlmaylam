@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيد الأضحى ١٤٤٧ مبارك</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+:root {
+  /* New palette */
+  --punch-red:#e63946;   --punch-red-l:#ff6b75;  --punch-red-d:#b02030;
+  --honeydew:#f1faee;
+  --frosted-blue:#a8dadc; --frosted-blue-d:#6fb8bb;
+  --cerulean:#457b9d;    --cerulean-l:#5a9dbf;   --cerulean-d:#2e5f7a;
+  --oxford-navy:#1d3557; --oxford-navy-d:#111f35;
+  /* Aliases used throughout */
+  --green:var(--cerulean);       --green-l:var(--cerulean-l);   --green-d:var(--cerulean-d);
+  --gold:var(--punch-red);       --gold-l:var(--punch-red-l);   --gold-d:var(--punch-red-d);
+  --cream:var(--honeydew);       --dark:var(--oxford-navy);     --white:#fff;
+  --r:16px; --rsm:10px; --sh:0 8px 32px rgba(0,0,0,.3);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--cream);min-height:100vh;overflow-x:hidden;direction:rtl}
+button,input,select,textarea{font-family:'Tajawal',sans-serif}
+button{cursor:pointer;border:none;outline:none}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+/* PAGES */
+.page{display:none;min-height:100vh}
+.page.active{display:block}
+
+/* ── LANDING ── */
+#page-landing{
+  position:relative;
+  background:radial-gradient(ellipse at center top,#2e5f7a 0%,#1d3557 65%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:100vh;text-align:center;padding:20px;overflow:hidden
+}
+.lbg{position:absolute;inset:0;background:
+  radial-gradient(circle at 20% 20%,rgba(230,57,70,.1) 0%,transparent 40%),
+  radial-gradient(circle at 80% 80%,rgba(69,123,157,.2) 0%,transparent 40%);z-index:0}
+.geo{position:absolute;inset:0;z-index:0;opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpolygon points='30,2 35,20 55,20 40,32 46,50 30,38 14,50 20,32 5,20 25,20' fill='%23a8dadc'/%3E%3C/svg%3E");
+  background-size:60px 60px}
+.fstars{position:absolute;inset:0;z-index:1;pointer-events:none}
+.fstar{position:absolute;animation:floatup linear infinite;opacity:.5}
+.lc{position:relative;z-index:2;width:100%;max-width:580px}
+/* crescent */
+.moon-wrap{position:relative;margin:0 auto 18px;width:148px;height:148px;animation:floatY 4s ease-in-out infinite}
+.moon-svg{width:100%;height:100%;filter:drop-shadow(0 0 28px rgba(168,218,220,.8))}
+.sdeco{position:absolute;animation:twinkle 2s ease-in-out infinite}
+.ltitle{
+  font-size:clamp(1.9rem,8vw,3.3rem);font-weight:900;
+  background:linear-gradient(135deg,var(--gold-l),var(--gold),var(--gold-d));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  line-height:1.2;margin-bottom:8px;animation:glowT 3s ease-in-out infinite
+}
+.lsub{font-size:clamp(.95rem,3.5vw,1.25rem);color:rgba(241,250,238,.8);margin-bottom:7px}
+.lyear{font-size:clamp(.82rem,2.8vw,.98rem);color:var(--frosted-blue);margin-bottom:32px;letter-spacing:2px;font-weight:700}
+.ldiv{width:110px;height:2px;background:linear-gradient(90deg,transparent,var(--punch-red),transparent);margin:0 auto 30px}
+.lanrow{display:flex;justify-content:center;gap:28px;margin-bottom:30px}
+.lan{animation:swing 3s ease-in-out infinite;transform-origin:top center}
+.lan:nth-child(2){animation-delay:.5s}
+.lan:nth-child(3){animation-delay:1s}
+.btn-game{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  width:100%;max-width:285px;padding:16px 26px;border-radius:50px;
+  font-size:1.1rem;font-weight:800;transition:all .3s ease;
+  margin:8px auto;position:relative;overflow:hidden
+}
+.btn-game::before{content:'';position:absolute;inset:0;background:rgba(255,255,255,.1);transform:translateX(-100%);transition:transform .3s}
+.btn-game:hover::before{transform:translateX(0)}
+.btn-game:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.bg1{background:linear-gradient(135deg,var(--punch-red),var(--punch-red-d));color:var(--white);box-shadow:0 6px 20px rgba(230,57,70,.4)}
+.bg2{background:linear-gradient(135deg,var(--cerulean),var(--cerulean-d));color:var(--honeydew);border:2px solid var(--frosted-blue);box-shadow:0 6px 20px rgba(69,123,157,.4)}
+.btn-adm-h{
+  position:fixed;bottom:18px;left:18px;width:36px;height:36px;
+  background:rgba(255,255,255,.05);border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.18);font-size:15px;transition:all .3s;z-index:100
+}
+.btn-adm-h:hover{background:rgba(255,255,255,.14);color:var(--frosted-blue)}
+.lc>*{animation:slideUp .6s ease backwards}
+.lc>*:nth-child(1){animation-delay:.1s}.lc>*:nth-child(2){animation-delay:.2s}
+.lc>*:nth-child(3){animation-delay:.3s}.lc>*:nth-child(4){animation-delay:.4s}
+.lc>*:nth-child(5){animation-delay:.5s}.lc>*:nth-child(6){animation-delay:.6s}
+.lc>*:nth-child(7){animation-delay:.7s}
+
+/* ── COMMON HEADER ── */
+.ghdr{
+  background:linear-gradient(135deg,var(--oxford-navy-d),var(--oxford-navy));
+  padding:13px 16px;display:flex;align-items:center;justify-content:space-between;
+  border-bottom:2px solid var(--punch-red);position:sticky;top:0;z-index:50
+}
+.ghtitle{font-size:1.1rem;font-weight:800;color:var(--frosted-blue)}
+.btn-back{background:rgba(230,57,70,.12);color:var(--punch-red);border:1px solid var(--punch-red);padding:6px 13px;border-radius:18px;font-size:.85rem;font-weight:700;transition:all .2s}
+.btn-back:hover{background:var(--punch-red);color:var(--white)}
+.sbadge{background:linear-gradient(135deg,var(--cerulean),var(--cerulean-d));color:var(--white);padding:5px 13px;border-radius:18px;font-size:.85rem;font-weight:800}
+.pbar-wrap{background:rgba(255,255,255,.08);height:5px}
+.pbar-fill{height:100%;background:linear-gradient(90deg,var(--frosted-blue),var(--cerulean));transition:width .4s ease}
+.tbadge{background:rgba(255,255,255,.1);border:2px solid var(--frosted-blue);color:var(--honeydew);padding:6px 13px;border-radius:18px;font-size:.92rem;font-weight:800;transition:all .3s}
+.tbadge.danger{border-color:#e63946;color:#e63946;animation:pulse .5s ease-in-out infinite}
+
+/* ── WAITING ROOM (shared) ── */
+.wait-wrap{padding:22px 18px;text-align:center;max-width:560px;margin:0 auto}
+.wait-wrap h2{font-size:1.45rem;font-weight:900;color:var(--frosted-blue);margin-bottom:8px}
+.wait-wrap p{color:rgba(241,250,238,.72);font-size:.9rem;margin-bottom:14px}
+#qrc{background:var(--white);padding:13px;border-radius:var(--r);display:inline-block;margin:14px auto;box-shadow:0 0 38px rgba(230,57,70,.25);border:3px solid var(--punch-red)}
+.join-form input{width:100%;max-width:265px;padding:12px 17px;border-radius:26px;border:2px solid var(--frosted-blue);background:rgba(255,255,255,.08);color:var(--honeydew);font-size:1rem;text-align:center;margin-bottom:10px;display:block;margin-left:auto;margin-right:auto}
+.join-form input::placeholder{color:rgba(241,250,238,.32)}
+.btn-join{background:linear-gradient(135deg,var(--punch-red),var(--punch-red-d));color:var(--white);padding:12px 35px;border-radius:26px;font-size:1.05rem;font-weight:800;display:block;margin:0 auto;transition:all .2s;min-width:180px}
+.btn-join:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(230,57,70,.4)}
+.plist-section{margin-top:20px;text-align:right}
+.plist-section h3{color:var(--frosted-blue);font-size:.9rem;font-weight:700;margin-bottom:10px}
+.plist-grid{display:flex;flex-wrap:wrap;gap:8px}
+.pchip{display:inline-flex;align-items:center;gap:6px;background:rgba(69,123,157,.25);border:1px solid var(--frosted-blue-d);border-radius:18px;padding:5px 11px;font-size:.85rem;font-weight:700;color:var(--honeydew);animation:popIn .3s ease}
+.btn-start-game{background:linear-gradient(135deg,var(--cerulean),var(--cerulean-d));color:var(--white);padding:14px 36px;border-radius:26px;font-size:1.1rem;font-weight:800;border:2px solid var(--frosted-blue);display:block;margin:18px auto 0;transition:all .2s;min-width:200px}
+.btn-start-game:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(69,123,157,.5)}
+/* admin-only start button label */
+.admin-badge-label{display:inline-block;background:rgba(230,57,70,.15);color:var(--punch-red);border:1px solid var(--punch-red);padding:3px 10px;border-radius:12px;font-size:.75rem;font-weight:700;margin-bottom:8px}
+
+/* Countdown overlay before game starts */
+.countdown-overlay{
+  position:fixed;inset:0;z-index:300;
+  display:none;align-items:center;justify-content:center;
+  background:rgba(13,20,40,.95);backdrop-filter:blur(10px)
+}
+.countdown-overlay.active{display:flex}
+.cd-num{font-size:clamp(5rem,25vw,10rem);font-weight:900;color:var(--punch-red);animation:cdPop .9s ease infinite;line-height:1;filter:drop-shadow(0 0 40px rgba(230,57,70,.7))}
+.cd-label{color:rgba(241,250,238,.7);font-size:1.2rem;font-weight:700;margin-top:10px}
+
+/* ── GAME 1 ── */
+#page-game1{background:linear-gradient(180deg,var(--oxford-navy) 0%,var(--oxford-navy-d) 100%);min-height:100vh}
+.g1c{padding:16px;max-width:480px;margin:0 auto}
+.qctr{text-align:center;color:var(--frosted-blue);font-size:.85rem;font-weight:700;margin-bottom:12px}
+.imgbox{background:var(--honeydew);border-radius:var(--r);overflow:hidden;margin-bottom:16px;border:3px solid var(--punch-red);box-shadow:var(--sh);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
+.imgbox img{width:100%;height:100%;object-fit:cover}
+.imoji{font-size:4.5rem}
+.hint{text-align:center;color:rgba(168,218,220,.7);font-size:.85rem;margin-bottom:12px}
+.slots-wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-bottom:15px;direction:rtl}
+.slot{width:42px;height:48px;background:rgba(255,255,255,.07);border:2px solid var(--frosted-blue);border-radius:var(--rsm);display:flex;align-items:center;justify-content:center;font-size:1.28rem;font-weight:800;color:var(--frosted-blue);cursor:pointer;transition:all .2s;user-select:none}
+.slot.filled{background:rgba(168,218,220,.15)}
+.slot.correct{background:rgba(69,123,157,.4);border-color:var(--frosted-blue);color:var(--frosted-blue)}
+.slot.wrong{background:rgba(230,57,70,.2);border-color:var(--punch-red);color:var(--punch-red);animation:shake .4s ease}
+.tiles-wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-bottom:16px;direction:rtl}
+.tile{width:46px;height:52px;background:linear-gradient(135deg,var(--cerulean),var(--cerulean-d));border:2px solid var(--frosted-blue);border-radius:var(--rsm);display:flex;align-items:center;justify-content:center;font-size:1.28rem;font-weight:800;color:var(--white);cursor:pointer;transition:all .15s;box-shadow:0 4px 12px rgba(0,0,0,.3);user-select:none}
+.tile:hover{transform:translateY(-3px) scale(1.05);background:linear-gradient(135deg,var(--frosted-blue-d),var(--cerulean))}
+.tile:active{transform:scale(.93)}
+.tile.used{opacity:.3;pointer-events:none;transform:scale(.9)}
+.btn-clear{display:block;margin:0 auto 15px;background:rgba(255,255,255,.09);color:var(--honeydew);padding:9px 26px;border-radius:18px;font-size:.9rem;font-weight:700;border:1px solid rgba(255,255,255,.17);transition:all .2s}
+.btn-clear:hover{background:rgba(255,255,255,.18)}
+
+/* Player answer status bar for G1 */
+.players-status{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px;justify-content:center}
+.pst-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:14px;font-size:.78rem;font-weight:700;border:1px solid;transition:all .3s}
+.pst-chip.waiting{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);color:rgba(241,250,238,.55)}
+.pst-chip.answered{background:rgba(69,123,157,.3);border-color:var(--frosted-blue);color:var(--frosted-blue)}
+.pst-chip.correct{background:rgba(69,123,157,.5);border-color:var(--frosted-blue);color:var(--frosted-blue)}
+.pst-chip.wrong{background:rgba(230,57,70,.2);border-color:var(--punch-red);color:var(--punch-red)}
+
+/* Result overlay */
+.res-ov{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:rgba(13,20,40,.9);backdrop-filter:blur(8px)}
+.res-ov.active{display:flex}
+.res-card{background:linear-gradient(135deg,var(--cerulean-d),var(--oxford-navy-d));border:3px solid var(--punch-red);border-radius:22px;padding:35px 26px;text-align:center;max-width:300px;width:90%;animation:popIn .4s cubic-bezier(.34,1.56,.64,1);box-shadow:0 0 55px rgba(230,57,70,.25)}
+.res-icon{font-size:3.5rem;margin-bottom:12px}
+.res-title{font-size:1.6rem;font-weight:900;color:var(--frosted-blue);margin-bottom:8px}
+.res-msg{font-size:.95rem;color:var(--honeydew);margin-bottom:16px}
+.res-score{font-size:1.28rem;font-weight:800;color:var(--punch-red-l);margin-bottom:20px}
+.btn-nxt{background:linear-gradient(135deg,var(--punch-red),var(--punch-red-d));color:var(--white);padding:12px 30px;border-radius:26px;font-size:1rem;font-weight:800;width:100%;transition:all .2s}
+.btn-nxt:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(230,57,70,.4)}
+
+/* ── GAME 2 QUESTION ── */
+#page-game2{background:linear-gradient(180deg,var(--oxford-navy-d) 0%,var(--oxford-navy) 100%);min-height:100vh}
+.g2c{padding:16px;max-width:580px;margin:0 auto}
+.qbox{background:linear-gradient(135deg,rgba(69,123,157,.15),rgba(29,53,87,.5));border:2px solid var(--frosted-blue);border-radius:var(--r);padding:22px 17px;margin-bottom:16px;position:relative}
+.qnum-badge{position:absolute;top:-11px;right:16px;background:var(--punch-red);color:var(--white);padding:3px 12px;border-radius:18px;font-size:.8rem;font-weight:800}
+.qtext{font-size:clamp(1rem,3.8vw,1.3rem);font-weight:700;color:var(--honeydew);line-height:1.5;margin-top:7px}
+.timer-ring{display:flex;align-items:center;justify-content:center;margin:12px auto;width:66px;height:66px;position:relative}
+.timer-ring svg{position:absolute;top:0;left:0;transform:rotate(-90deg)}
+.timer-ring circle{fill:none;stroke-width:6}
+.tbg{stroke:rgba(255,255,255,.1)}
+.tfg{stroke:var(--frosted-blue);stroke-linecap:round;transition:stroke-dashoffset 1s linear,stroke .3s}
+.tnum{font-size:1.4rem;font-weight:900;color:var(--frosted-blue);z-index:1}
+.ans-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.ans-btn{padding:14px 10px;border-radius:var(--rsm);font-size:.95rem;font-weight:700;text-align:center;transition:all .2s;border:2px solid transparent;color:var(--white);line-height:1.3;min-height:65px;display:flex;align-items:center;justify-content:center}
+.ans-btn:nth-child(1){background:linear-gradient(135deg,#e63946,#b02030)}
+.ans-btn:nth-child(2){background:linear-gradient(135deg,#457b9d,#2e5f7a)}
+.ans-btn:nth-child(3){background:linear-gradient(135deg,#a8dadc,#6fb8bb);color:var(--oxford-navy)}
+.ans-btn:nth-child(4){background:linear-gradient(135deg,#1d3557,#111f35);border:1px solid var(--frosted-blue)}
+.ans-btn:hover:not(:disabled){transform:scale(1.04);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.ans-btn:disabled{cursor:not-allowed}
+.ans-btn.correct-ans{border-color:#a8dadc!important;box-shadow:0 0 20px rgba(168,218,220,.5)}
+.ans-btn.wrong-ans{opacity:.35}
+.ans-status{text-align:center;color:rgba(241,250,238,.72);font-size:.9rem;font-weight:700;margin-top:12px;min-height:22px}
+/* players answered indicator */
+.answered-bar{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;justify-content:center}
+.ab-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.2);transition:background .3s}
+.ab-dot.done{background:var(--frosted-blue)}
+
+/* ── LEADERBOARD (shared) ── */
+.lb-page{padding:18px;text-align:center;max-width:560px;margin:0 auto}
+.lb-page h2{font-size:1.65rem;font-weight:900;color:var(--frosted-blue);margin-bottom:20px}
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin-bottom:22px}
+.pod-item{display:flex;flex-direction:column;align-items:center;flex:1;max-width:112px}
+.pod-av{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:900;margin-bottom:6px;border:3px solid}
+.pod-name{font-size:.8rem;font-weight:700;margin-bottom:3px;color:var(--honeydew);word-break:break-all;line-height:1.2}
+.pod-sc{font-size:.76rem;color:rgba(241,250,238,.62);margin-bottom:4px}
+.pod-blk{width:100%;border-radius:6px 6px 0 0;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.pod-item:nth-child(1) .pod-av{border-color:#C0C0C0;background:rgba(192,192,192,.18)}
+.pod-item:nth-child(2) .pod-av{border-color:var(--punch-red);background:rgba(230,57,70,.18)}
+.pod-item:nth-child(3) .pod-av{border-color:#CD7F32;background:rgba(205,127,50,.18)}
+.pod-item:nth-child(1) .pod-blk{height:76px;background:linear-gradient(180deg,#bbb,#888)}
+.pod-item:nth-child(2) .pod-blk{height:115px;background:linear-gradient(180deg,var(--punch-red-l),var(--punch-red-d))}
+.pod-item:nth-child(3) .pod-blk{height:56px;background:linear-gradient(180deg,#CD7F32,#9a601f)}
+.lb-full{background:rgba(255,255,255,.04);border-radius:var(--r);border:1px solid rgba(168,218,220,.2);overflow:hidden;margin-bottom:20px}
+.lb-row{display:flex;align-items:center;gap:11px;padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.05);transition:background .2s}
+.lb-row:hover{background:rgba(69,123,157,.1)}
+.lb-row:last-child{border-bottom:none}
+.lb-row.top3{background:rgba(230,57,70,.07)}
+.lb-rank{font-size:1rem;font-weight:900;min-width:26px;text-align:center}
+.lb-name{flex:1;font-size:.95rem;font-weight:700}
+.lb-sc{font-size:.95rem;font-weight:800;color:var(--punch-red-l)}
+.lb-corr{font-size:.78rem;color:rgba(241,250,238,.52);margin-right:6px}
+.btn-again{background:linear-gradient(135deg,var(--punch-red),var(--punch-red-d));color:var(--white);padding:14px 36px;border-radius:26px;font-size:1.05rem;font-weight:800;display:block;margin:0 auto;transition:all .2s}
+.btn-again:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(230,57,70,.4)}
+
+/* ── ADMIN ── */
+#page-admin{background:var(--oxford-navy);min-height:100vh}
+.adm-hdr{background:linear-gradient(135deg,var(--oxford-navy-d),var(--oxford-navy));border-bottom:3px solid var(--punch-red);padding:13px 17px;display:flex;align-items:center;justify-content:space-between}
+.adm-hdr h1{font-size:1.15rem;font-weight:900;color:var(--frosted-blue)}
+.adm-body{padding:16px;max-width:680px;margin:0 auto}
+.adm-tabs{display:flex;gap:7px;margin-bottom:16px;overflow-x:auto;padding-bottom:3px}
+.adm-tab{padding:8px 16px;background:rgba(255,255,255,.07);border-radius:18px;color:rgba(241,250,238,.62);font-size:.88rem;font-weight:700;cursor:pointer;transition:all .2s;white-space:nowrap;border:1px solid transparent}
+.adm-tab.active{background:var(--punch-red);color:var(--white)}
+.adm-tab:hover:not(.active){border-color:var(--frosted-blue);color:var(--frosted-blue)}
+.adm-panel{display:none}
+.adm-panel.active{display:block}
+.adm-stitle{font-size:1rem;font-weight:800;color:var(--frosted-blue);margin-bottom:11px;display:flex;align-items:center;gap:7px}
+.adm-form{background:rgba(255,255,255,.04);border:1px solid rgba(168,218,220,.2);border-radius:var(--r);padding:16px;margin-bottom:16px}
+.adm-inp{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(168,218,220,.3);border-radius:var(--rsm);padding:10px 14px;color:var(--honeydew);font-size:.95rem;margin-bottom:9px;transition:border-color .2s}
+.adm-inp:focus{border-color:var(--frosted-blue);outline:none}
+.adm-inp::placeholder{color:rgba(241,250,238,.27)}
+.btn-adm-add{background:linear-gradient(135deg,var(--cerulean),var(--cerulean-d));color:var(--white);padding:10px 20px;border-radius:17px;font-size:.94rem;font-weight:800;border:1px solid var(--frosted-blue);transition:all .2s}
+.btn-adm-add:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(69,123,157,.4)}
+.adm-qlist{margin-top:14px}
+.adm-qi{background:rgba(255,255,255,.04);border:1px solid rgba(168,218,220,.15);border-radius:var(--rsm);padding:11px 13px;margin-bottom:7px;display:flex;align-items:center;justify-content:space-between;gap:9px}
+.adm-qt{flex:1;font-size:.9rem;color:var(--honeydew)}
+.btn-del{background:rgba(230,57,70,.22);color:var(--punch-red-l);padding:5px 10px;border-radius:8px;font-size:.8rem;font-weight:700;border:1px solid rgba(230,57,70,.35);transition:all .2s}
+.btn-del:hover{background:rgba(230,57,70,.42)}
+.opts-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.opt-inp{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(168,218,220,.22);border-radius:var(--rsm);padding:9px 12px;color:var(--honeydew);font-size:.9rem}
+.opt-inp:focus{border-color:var(--frosted-blue);outline:none}
+.opt-inp::placeholder{color:rgba(241,250,238,.27)}
+.cor-sel{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(168,218,220,.3);border-radius:var(--rsm);padding:10px 14px;color:var(--honeydew);font-size:.95rem;margin-bottom:9px}
+.cor-sel option{background:var(--oxford-navy-d)}
+.ctrl-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn-ctrl{padding:10px 18px;border-radius:17px;font-size:.9rem;font-weight:800;transition:all .2s}
+.btn-cs{background:linear-gradient(135deg,var(--cerulean),var(--cerulean-d));color:var(--white);border:1px solid var(--frosted-blue)}
+.btn-cr{background:linear-gradient(135deg,#c0392b,#96281b);color:var(--white);border:1px solid #e74c3c}
+.btn-cg{background:linear-gradient(135deg,var(--punch-red),var(--punch-red-d));color:var(--white);border:1px solid var(--punch-red-d)}
+.btn-ctrl:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.adm-status{background:rgba(69,123,157,.18);border:1px solid var(--cerulean);border-radius:var(--rsm);padding:8px 13px;color:var(--frosted-blue);font-size:.86rem;font-weight:700;margin-top:12px;display:none}
+.adm-status.v{display:block}
+/* PIN */
+.pin-screen{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:35px 18px;text-align:center}
+.pin-screen .li{font-size:2.7rem;margin-bottom:16px}
+.pin-screen h2{font-size:1.35rem;font-weight:900;color:var(--frosted-blue);margin-bottom:7px}
+.pin-screen p{color:rgba(241,250,238,.6);margin-bottom:20px}
+.pin-inp{width:170px;padding:12px 16px;border-radius:26px;border:2px solid var(--frosted-blue);background:rgba(255,255,255,.07);color:var(--honeydew);font-size:1.1rem;text-align:center;margin-bottom:12px;letter-spacing:4px;display:block;margin-left:auto;margin-right:auto}
+.pin-inp:focus{outline:none;border-color:var(--punch-red)}
+.btn-pin{background:linear-gradient(135deg,var(--punch-red),var(--punch-red-d));color:var(--white);padding:12px 36px;border-radius:26px;font-size:1rem;font-weight:800;transition:all .2s}
+.btn-pin:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(230,57,70,.4)}
+.pin-err{color:var(--punch-red-l);font-size:.86rem;font-weight:700;margin-top:8px;display:none}
+.pin-err.v{display:block}
+
+/* ── QUIZ PICKER ── */
+.qpick-card{
+  background:linear-gradient(135deg,rgba(69,123,157,.18),rgba(29,53,87,.4));
+  border:2px solid rgba(168,218,220,.3);
+  border-radius:var(--r);padding:18px 20px;
+  margin-bottom:14px;cursor:pointer;
+  transition:all .25s;display:flex;align-items:center;gap:14px;
+  animation:popIn .35s ease backwards;
+}
+.qpick-card:hover{
+  border-color:var(--frosted-blue);
+  background:linear-gradient(135deg,rgba(69,123,157,.3),rgba(29,53,87,.6));
+  transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.qpick-card.active-card{
+  border-color:var(--punch-red);border-width:2px;
+  background:linear-gradient(135deg,rgba(230,57,70,.12),rgba(29,53,87,.5));
+}
+.qpick-icon{font-size:2rem;flex-shrink:0}
+.qpick-info{flex:1}
+.qpick-name{font-size:1.1rem;font-weight:800;color:var(--honeydew);margin-bottom:4px}
+.qpick-meta{font-size:.82rem;color:rgba(241,250,238,.5)}
+.qpick-active-tag{display:inline-block;background:var(--punch-red);color:#fff;font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:8px;margin-right:6px;vertical-align:middle}
+.qpick-arrow{color:var(--frosted-blue);font-size:1.3rem;flex-shrink:0}
+.qpick-empty{text-align:center;padding:40px 20px;color:rgba(241,250,238,.4);font-size:.95rem;line-height:1.7}
+
+/* ── QUIZ MANAGER ── */
+.qz-card{background:rgba(69,123,157,.12);border:1px solid rgba(168,218,220,.25);border-radius:var(--r);padding:13px 15px;margin-bottom:10px;cursor:pointer;transition:all .2s;position:relative}
+.qz-card:hover{background:rgba(69,123,157,.22);border-color:var(--frosted-blue)}
+.qz-card.active-qz{background:rgba(230,57,70,.1);border-color:var(--punch-red);border-width:2px}
+.qz-card-title{font-size:1rem;font-weight:800;color:var(--honeydew);margin-bottom:4px}
+.qz-card-meta{font-size:.8rem;color:rgba(241,250,238,.55)}
+.qz-active-tag{display:inline-block;background:var(--punch-red);color:#fff;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:10px;margin-right:6px;vertical-align:middle}
+.qz-edit-qi{background:rgba(255,255,255,.04);border:1px solid rgba(168,218,220,.15);border-radius:var(--rsm);padding:11px 13px;margin-bottom:7px}
+.qz-qi-top{display:flex;align-items:flex-start;gap:9px}
+.qz-qi-q{flex:1;font-size:.9rem;color:var(--honeydew);margin-bottom:6px}
+.qz-qi-opts{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:6px}
+.qz-opt-inp{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(168,218,220,.2);border-radius:7px;padding:7px 10px;color:var(--honeydew);font-size:.85rem}
+.qz-opt-inp:focus{border-color:var(--frosted-blue);outline:none}
+.qz-opt-inp.correct-opt{border-color:var(--frosted-blue)!important;background:rgba(69,123,157,.18)}
+.qz-qi-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.btn-save-q{background:rgba(69,123,157,.3);color:var(--frosted-blue);border:1px solid var(--frosted-blue-d);padding:5px 11px;border-radius:8px;font-size:.8rem;font-weight:700;transition:all .2s}
+.btn-save-q:hover{background:rgba(69,123,157,.5)}
+
+/* Confetti */
+.cpiece{position:fixed;pointer-events:none;z-index:400;animation:cfall linear forwards}
+
+/* ── KEYFRAMES ── */
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes floatup{0%{transform:translateY(105vh) rotate(0deg);opacity:0}8%{opacity:.5}92%{opacity:.5}100%{transform:translateY(-50px) rotate(360deg);opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes glowT{0%,100%{filter:brightness(1)}50%{filter:brightness(1.18)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+@keyframes popIn{0%{transform:scale(.45);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes cdPop{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes cfall{0%{transform:translateY(-15px) rotate(0deg);opacity:1}100%{transform:translateY(102vh) rotate(720deg);opacity:0}}
+@keyframes slideUp{from{transform:translateY(26px);opacity:0}to{transform:translateY(0);opacity:1}}
+
+@media(max-width:370px){
+  .slot{width:36px;height:42px;font-size:1.1rem}
+  .tile{width:40px;height:46px;font-size:1.1rem}
+  .ans-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+
+<!-- ══════════ LANDING ══════════ -->
+<div id="page-landing" class="page active">
+  
+  <div class="fstars" id="fstars"></div>
+  <div class="lc">
+    <div class="moon-wrap">
+      <svg class="moon-svg" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="mg" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" style="stop-color:#a8dadc"/>
+            <stop offset="100%" style="stop-color:#457b9d"/>
+          </radialGradient>
+          <filter id="mg2"><feGaussianBlur stdDeviation="5" result="b"/><feComposite in="SourceGraphic" in2="b" operator="over"/></filter>
+        </defs>
+        <circle cx="78" cy="80" r="56" fill="url(#mg)" filter="url(#mg2)"/>
+        <circle cx="100" cy="64" r="49" fill="#1d3557"/>
+        <polygon points="126,42 129.5,53 141,53 132,60 135.5,71 126,64.5 116.5,71 120,60 111,53 122.5,53" fill="#f1faee" opacity=".92"/>
+      </svg>
+      <svg class="sdeco" style="top:6px;left:8px;animation-delay:.2s" width="17" height="17" viewBox="0 0 20 20"><polygon points="10,1 12,7 19,7 13,11 15,18 10,14 5,18 7,11 1,7 8,7" fill="#a8dadc"/></svg>
+      <svg class="sdeco" style="top:27px;right:11px;animation-delay:.8s" width="12" height="12" viewBox="0 0 20 20"><polygon points="10,1 12,7 19,7 13,11 15,18 10,14 5,18 7,11 1,7 8,7" fill="#f1faee"/></svg>
+      <svg class="sdeco" style="bottom:16px;left:16px;animation-delay:1.3s" width="14" height="14" viewBox="0 0 20 20"><polygon points="10,1 12,7 19,7 13,11 15,18 10,14 5,18 7,11 1,7 8,7" fill="#e63946"/></svg>
+    </div>
+    <h1 class="ltitle">عيد الأضحى مبارك</h1>
+    <p class="lsub">بمناسبة عيد الأضحى المبارك</p>
+    <p class="lyear">١٤٤٧ هـ — ٢٠٢٦ م</p>
+    <div class="ldiv"></div>
+    <div class="lanrow">
+      <svg class="lan" width="30" height="50" viewBox="0 0 30 50"><line x1="15" y1="0" x2="15" y2="7" stroke="#a8dadc" stroke-width="1.4"/><rect x="10" y="7" width="10" height="3.5" rx="1.8" fill="#a8dadc"/><ellipse cx="15" cy="28" rx="10" ry="16" fill="#457b9d" stroke="#a8dadc" stroke-width="1.4"/><line x1="5" y1="19" x2="25" y2="19" stroke="#a8dadc" stroke-width=".8"/><line x1="5" y1="28" x2="25" y2="28" stroke="#a8dadc" stroke-width=".8"/><line x1="7" y1="37" x2="23" y2="37" stroke="#a8dadc" stroke-width=".8"/><ellipse cx="15" cy="44" rx="5.5" ry="3" fill="#a8dadc" opacity=".7"/><ellipse cx="15" cy="28" rx="5" ry="8.5" fill="#e63946" opacity=".22"/></svg>
+      <svg class="lan" width="40" height="63" viewBox="0 0 40 63"><line x1="20" y1="0" x2="20" y2="9" stroke="#a8dadc" stroke-width="1.8"/><rect x="13" y="9" width="14" height="4.5" rx="2.3" fill="#a8dadc"/><ellipse cx="20" cy="36" rx="14" ry="21" fill="#2e5f7a" stroke="#a8dadc" stroke-width="1.8"/><line x1="6" y1="24" x2="34" y2="24" stroke="#a8dadc" stroke-width="1.1"/><line x1="6" y1="36" x2="34" y2="36" stroke="#a8dadc" stroke-width="1.1"/><line x1="8" y1="48" x2="32" y2="48" stroke="#a8dadc" stroke-width="1.1"/><ellipse cx="20" cy="57" rx="8" ry="4" fill="#a8dadc" opacity=".7"/><ellipse cx="20" cy="36" rx="6.5" ry="11.5" fill="#e63946" opacity=".28"/></svg>
+      <svg class="lan" width="30" height="50" viewBox="0 0 30 50"><line x1="15" y1="0" x2="15" y2="7" stroke="#a8dadc" stroke-width="1.4"/><rect x="10" y="7" width="10" height="3.5" rx="1.8" fill="#a8dadc"/><ellipse cx="15" cy="28" rx="10" ry="16" fill="#457b9d" stroke="#a8dadc" stroke-width="1.4"/><line x1="5" y1="19" x2="25" y2="19" stroke="#a8dadc" stroke-width=".8"/><line x1="5" y1="28" x2="25" y2="28" stroke="#a8dadc" stroke-width=".8"/><line x1="7" y1="37" x2="23" y2="37" stroke="#a8dadc" stroke-width=".8"/><ellipse cx="15" cy="44" rx="5.5" ry="3" fill="#a8dadc" opacity=".7"/><ellipse cx="15" cy="28" rx="5" ry="8.5" fill="#e63946" opacity=".18"/></svg>
+    </div>
+    <button class="btn-game bg1" onclick="showPage('game1')">🔤 لعبة حروف</button>
+    <!-- Quiz buttons rendered dynamically -->
+    <div id="landing-quiz-btns"></div>
+  </div>
+  <button class="btn-adm-h" onclick="showPage('admin')">⚙</button>
+</div>
+
+<!-- ══════════ GAME 1 ══════════ -->
+<div id="page-game1" class="page">
+  <!-- Waiting Room -->
+  <div id="g1-wait">
+    <div class="ghdr">
+      <button class="btn-back" onclick="showPage('landing')">← رجوع</button>
+      <span class="ghtitle">🔤 لعبة الحروف</span>
+      <span class="sbadge" id="g1-player-badge">0 لاعب</span>
+    </div>
+    <div class="wait-wrap">
+      <h2>🎮 غرفة الانتظار</h2>
+      <p>امسح الكود بجوالك أو أدخل اسمك للانضمام</p>
+      <div id="g1-qrc"></div>
+      <p style="color:var(--gold);font-size:.8rem;margin-bottom:16px">امسح QR للانضمام من جهاز آخر</p>
+      <div class="join-form">
+        <input type="text" id="g1-name-inp" placeholder="اسمك هنا..." maxlength="18"/>
+        <button class="btn-join" onclick="g1JoinPlayer()">انضم 🎯</button>
+      </div>
+      <div class="plist-section">
+        <h3>المشاركون (<span id="g1-pcount">0</span>)</h3>
+        <div class="plist-grid" id="g1-pchips"></div>
+      </div>
+      <div class="admin-badge-label">يبدأ الأدمن اللعبة</div>
+      <div id="g1-admin-start-btn" style="display:none">
+        <button class="btn-start-game" onclick="g1AdminStart()">🚀 ابدأ اللعبة</button>
+      </div>
+      <div id="g1-wait-msg" style="color:rgba(255,248,231,.5);font-size:.9rem;margin-top:15px">في انتظار بدء اللعبة...</div>
+    </div>
+  </div>
+  <!-- Countdown -->
+  <div class="countdown-overlay" id="g1-cd">
+    <div style="text-align:center">
+      <div class="cd-num" id="g1-cdnum">3</div>
+      <div class="cd-label">استعد!</div>
+    </div>
+  </div>
+  <!-- Game Area -->
+  <div id="g1-game" style="display:none">
+    <div class="ghdr">
+      <span class="tbadge" id="g1-timer-el">⏱ 60</span>
+      <span class="ghtitle">🔤 لعبة الحروف</span>
+      <span class="sbadge" id="g1-score-el">0 نقطة</span>
+    </div>
+    <div class="pbar-wrap"><div class="pbar-fill" id="g1-pbar" style="width:0%"></div></div>
+    <div class="g1c" id="g1-area"></div>
+  </div>
+  <!-- Result Overlay -->
+  <div class="res-ov" id="g1-res-ov">
+    <div class="res-card">
+      <div class="res-icon" id="g1-res-icon">🎉</div>
+      <div class="res-title" id="g1-res-title"></div>
+      <div class="res-msg" id="g1-res-msg"></div>
+      <div class="res-score" id="g1-res-score"></div>
+      <button class="btn-nxt" id="g1-res-btn">التالي →</button>
+    </div>
+  </div>
+  <!-- Leaderboard -->
+  <div id="g1-lb" style="display:none">
+    <div class="ghdr">
+      <span></span>
+      <span class="ghtitle">🏆 النتائج النهائية</span>
+      <span></span>
+    </div>
+    <div class="lb-page">
+      <h2>🏆 ترتيب اللاعبين</h2>
+      <div class="podium" id="g1-podium"></div>
+      <div class="lb-full" id="g1-lbfull"></div>
+      <button class="btn-again" onclick="g1BackToWait()">🔄 جولة جديدة</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ GAME 2 ══════════ -->
+<div id="page-game2" class="page">
+  <!-- Waiting Room -->
+  <div id="g2-wait">
+    <div class="ghdr">
+      <button class="btn-back" onclick="showPage('landing')">← رجوع</button>
+      <span class="ghtitle" id="g2-header-title">🏆 مسابقة معلومات</span>
+      <span class="sbadge" id="g2-player-badge">0 لاعب</span>
+    </div>
+    <div class="wait-wrap">
+      <h2 id="g2-wait-title">🎮 غرفة الانتظار</h2>
+      <p id="g2-quiz-name-label" style="color:var(--frosted-blue);font-size:1rem;font-weight:800;margin-bottom:6px;display:none"></p>
+      <p>امسح الكود بجوالك أو أدخل اسمك للانضمام</p>
+      <div id="g2-qrc"></div>
+      <p style="color:var(--gold);font-size:.8rem;margin-bottom:16px">امسح QR للانضمام من جهاز آخر</p>
+      <div class="join-form">
+        <input type="text" id="g2-name-inp" placeholder="اسمك هنا..." maxlength="18"/>
+        <button class="btn-join" onclick="g2JoinPlayer()">انضم 🎯</button>
+      </div>
+      <div class="plist-section">
+        <h3>المشاركون (<span id="g2-pcount">0</span>)</h3>
+        <div class="plist-grid" id="g2-pchips"></div>
+      </div>
+
+      <!-- Start section: visible to all after joining -->
+      <div id="g2-start-section" style="display:none;margin-top:18px">
+        <div style="margin-bottom:10px">
+          <select class="cor-sel" id="g2-quiz-sel" style="width:100%;font-size:1rem;padding:12px 16px">
+            <option value="">— اختر المسابقة —</option>
+          </select>
+        </div>
+        <button class="btn-start-game" onclick="g2StartFromSelector()">🚀 ابدأ المسابقة</button>
+      </div>
+      <div id="g2-wait-msg" style="color:rgba(255,248,231,.5);font-size:.9rem;margin-top:15px">انضم أولاً ثم اختر المسابقة وابدأ</div>
+    </div>
+  </div>
+  <!-- Countdown -->
+  <div class="countdown-overlay" id="g2-cd">
+    <div style="text-align:center">
+      <div class="cd-num" id="g2-cdnum">3</div>
+      <div class="cd-label">استعد!</div>
+    </div>
+  </div>
+  <!-- Question Area -->
+  <div id="g2-game" style="display:none">
+    <div class="ghdr">
+      <span class="tbadge" id="g2-timer-text">20</span>
+      <span class="ghtitle" id="g2-q-counter">سؤال 1/10</span>
+      <span class="sbadge" id="g2-score-el">0 نقطة</span>
+    </div>
+    <div class="g2c">
+      <div class="qbox">
+        <div class="qnum-badge" id="g2-qnum">١</div>
+        <div class="qtext" id="g2-qtext">نص السؤال</div>
+      </div>
+      <div class="timer-ring">
+        <svg width="66" height="66">
+          <circle class="tbg" cx="33" cy="33" r="28"/>
+          <circle class="tfg" id="g2-tcircle" cx="33" cy="33" r="28" stroke-dasharray="176" stroke-dashoffset="0"/>
+        </svg>
+        <span class="tnum" id="g2-tnum">20</span>
+      </div>
+      <div class="ans-grid" id="g2-ans-grid"></div>
+      <div class="ans-status" id="g2-ans-status"></div>
+      <div class="answered-bar" id="g2-ans-bar"></div>
+    </div>
+  </div>
+  <!-- Leaderboard -->
+  <div id="g2-lb" style="display:none">
+    <div class="ghdr"><span></span><span class="ghtitle">🏆 النتائج النهائية</span><span></span></div>
+    <div class="lb-page">
+      <h2>🏆 ترتيب المتسابقين</h2>
+      <div class="podium" id="g2-podium"></div>
+      <div class="lb-full" id="g2-lbfull"></div>
+      <button class="btn-again" onclick="g2BackToWait()">🔄 جولة جديدة</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ ADMIN ══════════ -->
+<div id="page-admin" class="page">
+  <div id="adm-pin-scr" class="pin-screen">
+    <div class="li">🔐</div>
+    <h2>لوحة الإدارة</h2>
+    <p>أدخل رمز الدخول</p>
+    <input type="password" class="pin-inp" id="pin-inp" placeholder="••••" maxlength="6" onkeydown="if(event.key==='Enter')chkPin()"/>
+    <button class="btn-pin" onclick="chkPin()">دخول</button>
+    <div class="pin-err" id="pin-err">❌ رمز خاطئ</div>
+    <button class="btn-back" style="margin-top:16px" onclick="showPage('landing')">← رجوع</button>
+  </div>
+  <div id="adm-dash" style="display:none">
+    <div class="adm-hdr">
+      <h1>⚙️ لوحة الإدارة</h1>
+      <button class="btn-back" onclick="showPage('landing')">← خروج</button>
+    </div>
+    <div class="adm-body">
+      <div class="adm-tabs">
+        <button class="adm-tab active" onclick="swTab(event,'g1q')">أسئلة الحروف</button>
+        <button class="adm-tab" onclick="swTab(event,'quizzes')">📋 المسابقات</button>
+        <button class="adm-tab" onclick="swTab(event,'ctrl')">التحكم</button>
+      </div>
+      <!-- G1 questions -->
+      <div class="adm-panel active" id="adm-g1q">
+        <div class="adm-stitle">🔤 إضافة سؤال – الحروف</div>
+        <div class="adm-form">
+          <input class="adm-inp" id="ag1-word" placeholder="الكلمة (مثل: جمل)"/>
+          <input class="adm-inp" id="ag1-hint" placeholder="تلميح (اختياري)"/>
+          <input class="adm-inp" id="ag1-emoji" placeholder="إيموجي أو رابط صورة (مثل: 🐪)"/>
+          <button class="btn-adm-add" onclick="admAddG1()">➕ إضافة</button>
+        </div>
+        <div class="adm-stitle">📋 قائمة الأسئلة</div>
+        <div class="adm-qlist" id="adm-g1list"></div>
+      </div>
+
+      <!-- ── QUIZZES PANEL ── -->
+      <div class="adm-panel" id="adm-quizzes">
+        <div class="adm-stitle">🏆 إدارة المسابقات</div>
+
+        <!-- Create new quiz -->
+        <div class="adm-form" style="margin-bottom:14px">
+          <div style="display:flex;gap:9px;align-items:center;flex-wrap:wrap">
+            <input class="adm-inp" id="qz-new-name" placeholder="اسم المسابقة الجديدة..." style="flex:1;margin-bottom:0"/>
+            <button class="btn-adm-add" onclick="qzNewQuiz()" style="white-space:nowrap;flex-shrink:0">➕ إنشاء</button>
+          </div>
+        </div>
+
+        <!-- Quiz list -->
+        <div class="adm-stitle">📋 المسابقات المحفوظة</div>
+        <div id="qz-list-wrap" style="margin-bottom:16px">
+          <div style="text-align:center;color:rgba(241,250,238,.38);font-size:.88rem;padding:16px">لا توجد مسابقات بعد — أنشئ واحدة أعلاه</div>
+        </div>
+
+        <!-- Edit selected quiz (shown when one is selected) -->
+        <div id="qz-editor" style="display:none">
+          <div class="adm-form" style="border-color:var(--punch-red);border-width:2px">
+            <div style="display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap">
+              <span style="color:var(--frosted-blue);font-size:.82rem;font-weight:700">تعديل اسم:</span>
+              <input class="adm-inp" id="qz-rename-inp" placeholder="اسم المسابقة..." style="flex:1;margin-bottom:0"/>
+              <button class="btn-adm-add" onclick="qzRenameQuiz()" style="white-space:nowrap">💾 حفظ</button>
+              <button class="btn-del" onclick="qzDeleteQuiz()" style="padding:8px 13px;white-space:nowrap">🗑 حذف</button>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+              <span id="qz-active-label" style="font-size:.82rem;font-weight:700;color:rgba(241,250,238,.45)">⬜ غير مفعّلة</span>
+              <button class="btn-ctrl btn-cg" onclick="qzSetActive()" style="padding:7px 14px;font-size:.82rem">⚡ تفعيل للعب</button>
+            </div>
+          </div>
+
+          <div class="adm-stitle">➕ إضافة سؤال</div>
+          <div class="adm-form">
+            <input class="adm-inp" id="qz-q" placeholder="نص السؤال"/>
+            <div class="opts-grid">
+              <input class="opt-inp" id="qz-o1" placeholder="الخيار أ"/>
+              <input class="opt-inp" id="qz-o2" placeholder="الخيار ب"/>
+              <input class="opt-inp" id="qz-o3" placeholder="الخيار ج"/>
+              <input class="opt-inp" id="qz-o4" placeholder="الخيار د"/>
+            </div>
+            <select class="cor-sel" id="qz-correct">
+              <option value="0">✅ الصحيحة: الخيار أ</option>
+              <option value="1">✅ الصحيحة: الخيار ب</option>
+              <option value="2">✅ الصحيحة: الخيار ج</option>
+              <option value="3">✅ الصحيحة: الخيار د</option>
+            </select>
+            <button class="btn-adm-add" onclick="qzAddQuestion()">➕ إضافة سؤال</button>
+          </div>
+
+          <div class="adm-stitle">📋 أسئلة هذه المسابقة</div>
+          <div class="adm-qlist" id="qz-qlist"></div>
+        </div>
+      </div>
+
+      <!-- Control -->
+      <div class="adm-panel" id="adm-ctrl">
+        <div class="adm-stitle">🎮 التحكم في الألعاب</div>
+        <div class="adm-form">
+          <p style="color:rgba(255,248,231,.62);font-size:.86rem;margin-bottom:14px">
+            ابدأ اللعبتين من هنا — كل المشاركين المتصلين سيتلقون الأمر فوراً.<br>
+            رمز الدخول: <strong style="color:var(--punch-red)">1447</strong>
+          </p>
+
+          <!-- G1 Start -->
+          <div style="margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid rgba(168,218,220,.15)">
+            <div class="adm-stitle" style="margin-bottom:10px">🔤 لعبة الحروف</div>
+            <div class="ctrl-btns">
+              <button class="btn-ctrl btn-cg" onclick="admStartG1()">▶️ ابدأ لعبة الحروف</button>
+              <button class="btn-ctrl btn-cs" onclick="admResetG1()">🔄 إعادة تعيين</button>
+            </div>
+          </div>
+
+          <!-- G2 Start with quiz selector -->
+          <div style="margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid rgba(168,218,220,.15)">
+            <div class="adm-stitle" style="margin-bottom:10px">🏆 المسابقة</div>
+            <select class="cor-sel" id="ctrl-quiz-sel" onchange="ctrlQuizSelChange()" style="width:100%;margin-bottom:10px;font-size:.95rem">
+              <option value="">— اختر المسابقة —</option>
+            </select>
+            <div id="ctrl-quiz-preview" style="display:none;background:rgba(69,123,157,.12);border:1px solid rgba(168,218,220,.25);border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:.85rem;color:var(--frosted-blue)"></div>
+            <div class="ctrl-btns">
+              <button class="btn-ctrl btn-cg" onclick="admStartG2()">▶️ ابدأ المسابقة</button>
+              <button class="btn-ctrl btn-cs" onclick="admResetG2()">🔄 إعادة تعيين</button>
+            </div>
+          </div>
+
+          <button class="btn-ctrl btn-cr" onclick="admResetAll()" style="width:100%">⚠️ مسح كل البيانات</button>
+          <div class="adm-status" id="adm-status"></div>
+        </div>
+        <div class="adm-stitle">📊 إحصائيات</div>
+        <div class="adm-form" id="adm-stats"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ JAVASCRIPT ══════════ -->
+<script>
+/* ════════ CONSTANTS ════════ */
+const PIN = '1447';
+const SYNC_KEY  = 'eid_sync';
+const G1Q_KEY   = 'eid_g1q';
+const G2Q_KEY   = 'eid_g2q';
+const G1P_KEY   = 'eid_g1p';
+const G2P_KEY   = 'eid_g2p';
+const QZ_KEY    = 'eid_quizzes';
+const QZ_ACTIVE = 'eid_quiz_active';
+
+/* ════════ DEFAULT DATA ════════ */
+const DEF_G1 = [
+  {word:'جمل',hint:'حيوان الصحراء',emoji:'🐪'},
+  {word:'خروف',hint:'يُذبح في عيد الأضحى',emoji:'🐑'},
+  {word:'كعبة',hint:'قبلة المسلمين',emoji:'🕋'},
+  {word:'هلال',hint:'شكل القمر في بداياته',emoji:'🌙'},
+  {word:'نجمة',hint:'تضيء السماء ليلاً',emoji:'⭐'},
+  {word:'فانوس',hint:'يُزيّن المنازل في الأعياد',emoji:'🏮'},
+  {word:'تمر',hint:'ثمرة النخيل الحلوة',emoji:'🟤'},
+  {word:'مكة',hint:'أقدس مدينة في الإسلام',emoji:'🌍'},
+  {word:'عباءة',hint:'لباس سعودي تقليدي',emoji:'👘'},
+  {word:'صلاة',hint:'ركن من أركان الإسلام',emoji:'🤲'},
+  {word:'منى',hint:'منطقة قرب مكة للحجاج',emoji:'⛺'},
+  {word:'ذبيحة',hint:'قربان العيد',emoji:'🐄'},
+];
+const DEF_G2 = [
+  {q:'في أي شهر هجري يقع عيد الأضحى؟',opts:['شوال','ذو الحجة','رمضان','المحرم'],correct:1},
+  {q:'كم يوماً تمتد أيام التشريق؟',opts:['يوم واحد','يومان','ثلاثة أيام','أربعة أيام'],correct:2},
+  {q:'ما اسم الشعيرة في اليوم التاسع من ذي الحجة؟',opts:['الطواف','السعي','الوقوف بعرفة','رمي الجمرات'],correct:2},
+  {q:'من أين يُرمى الجمرات في الحج؟',opts:['مكة المكرمة','منى','عرفات','مزدلفة'],correct:1},
+  {q:'كم مرة يطوف الحاج في طواف الإفاضة؟',opts:['خمس','سبع','تسع','ثلاث'],correct:1},
+  {q:'أي الأيام يُسمى بيوم النحر؟',opts:['السابع','الثامن','التاسع','العاشر'],correct:3},
+  {q:'ما الحيوان في "فديناه بذبح عظيم"؟',opts:['بقرة','كبش','ناقة','دجاجة'],correct:1},
+  {q:'ما اسم جبل الوقوف في الحج؟',opts:['جبل النور','جبل ثور','جبل عرفات','جبل أحد'],correct:2},
+  {q:'كم ركعة في صلاة العيد؟',opts:['ركعتان','أربع','ثلاث','ست'],correct:0},
+  {q:'كم شوطاً للسعي بين الصفا والمروة؟',opts:['خمسة','ستة','سبعة','ثمانية'],correct:2},
+];
+
+/* ════════ STATE ════════ */
+let g1Questions=[], g2Questions=[];
+let g1Players=[], g2Players=[];
+let myName='', myGame='';
+let isAdmin=false;
+let quizzes=[], qzCurrentId=null;   // quiz manager
+
+let g1Idx=0, g1Timer=null, g1TimeLeft=60;
+let g1Slots=[], g1UsedTiles=[], g1Answer='', g1TileLetters=[];
+let myG1Score=0, myG1Correct=0;
+
+let g2Idx=0, g2Timer=null, g2TimeLeft=20;
+let myG2Score=0, myG2Correct=0;
+let g2AnsweredThisQ=false;
+
+/* ════════ STORAGE HELPERS ════════ */
+function loadQ(){
+  const r1=localStorage.getItem(G1Q_KEY), r2=localStorage.getItem(G2Q_KEY);
+  g1Questions = r1?JSON.parse(r1):JSON.parse(JSON.stringify(DEF_G1));
+  // If there's an active quiz from quiz manager, prefer it
+  loadQuizzes();
+  const activeId=getActiveQuizId();
+  const activeQz=activeId?quizzes.find(q=>q.id===activeId):null;
+  if(activeQz && activeQz.questions.length){
+    g2Questions = JSON.parse(JSON.stringify(activeQz.questions));
+  } else {
+    g2Questions = r2?JSON.parse(r2):JSON.parse(JSON.stringify(DEF_G2));
+  }
+}
+function saveG1Q(){ localStorage.setItem(G1Q_KEY, JSON.stringify(g1Questions)); }
+function saveG2Q(){ localStorage.setItem(G2Q_KEY, JSON.stringify(g2Questions)); }
+
+function loadPlayers(){
+  const p1=localStorage.getItem(G1P_KEY), p2=localStorage.getItem(G2P_KEY);
+  g1Players = p1?JSON.parse(p1):[];
+  g2Players = p2?JSON.parse(p2):[];
+}
+function saveG1P(){ localStorage.setItem(G1P_KEY, JSON.stringify(g1Players)); }
+function saveG2P(){ localStorage.setItem(G2P_KEY, JSON.stringify(g2Players)); }
+
+/* broadcast a sync event to all tabs via localStorage */
+function broadcast(data){
+  localStorage.setItem(SYNC_KEY, JSON.stringify({...data, _t: Date.now()}));
+}
+function readSync(){
+  const v=localStorage.getItem(SYNC_KEY);
+  return v?JSON.parse(v):null;
+}
+
+/* ════════ PAGE ROUTER ════════ */
+function showPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  window.scrollTo(0,0);
+  if(name==='landing') renderLandingQuizBtns();
+  if(name==='game1') initG1Wait();
+  if(name==='game2') initG2Wait();
+  if(name==='admin') initAdmin();
+}
+
+function renderLandingQuizBtns(){
+  loadQuizzes();
+  const wrap=document.getElementById('landing-quiz-btns');
+  if(!wrap) return;
+  wrap.innerHTML='';
+  const activeId=getActiveQuizId();
+
+  if(!quizzes.length){
+    // fallback single button when no quizzes created yet
+    const btn=document.createElement('button');
+    btn.className='btn-game bg2';
+    btn.innerHTML='🏆 مسابقة معلومات';
+    btn.onclick=()=>{ sessionStorage.removeItem('selectedQuizId'); sessionStorage.removeItem('selectedQuizName'); showPage('game2'); };
+    wrap.appendChild(btn);
+    return;
+  }
+
+  quizzes.forEach(qz=>{
+    const isActive=qz.id===activeId;
+    const btn=document.createElement('button');
+    btn.className='btn-game bg2';
+    btn.style.position='relative';
+    btn.innerHTML=`🏆 ${esc(qz.name)}${isActive?'<span style="position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:var(--punch-red);color:#fff;font-size:.6rem;padding:1px 7px;border-radius:8px;white-space:nowrap;font-weight:800">⚡ نشطة</span>':''}`;
+    btn.onclick=()=>enterQuiz(qz.id);
+    wrap.appendChild(btn);
+  });
+}
+
+function enterQuiz(id){
+  // set this quiz as active for this session
+  const qz=quizzes.find(q=>q.id===id);
+  if(!qz) return;
+  // Load its questions into g2Questions
+  g2Questions=JSON.parse(JSON.stringify(qz.questions));
+  // Store selection so initG2Wait shows correct name
+  sessionStorage.setItem('selectedQuizId', id);
+  sessionStorage.setItem('selectedQuizName', qz.name);
+  showPage('game2');
+}
+
+/* ════════ PARTICLES ════════ */
+function initFstars(){
+  const c=document.getElementById('fstars'); if(!c)return;
+  c.innerHTML='';
+  const svg=`<svg width="13" height="13" viewBox="0 0 20 20"><polygon points="10,1 12,7 19,7 13,11 15,18 10,14 5,18 7,11 1,7 8,7" fill="#a8dadc"/></svg>`;
+  for(let i=0;i<18;i++){const e=document.createElement('div');e.className='fstar';e.innerHTML=svg;e.style.left=Math.random()*100+'%';e.style.animationDuration=(Math.random()*9+7)+'s';e.style.animationDelay=-(Math.random()*13)+'s';e.style.opacity=Math.random()*.5+.15;e.style.transform=`scale(${Math.random()*.7+.33})`;c.appendChild(e);}
+}
+
+/* ════════ CONFETTI ════════ */
+function confetti(){
+  const cols=['#e63946','#a8dadc','#457b9d','#1d3557','#f1faee','#ff6b75','#6fb8bb'];
+  for(let i=0;i<75;i++) setTimeout(()=>{
+    const p=document.createElement('div');p.className='cpiece';
+    p.style.left=Math.random()*100+'vw';p.style.top='-18px';
+    p.style.background=cols[Math.floor(Math.random()*cols.length)];
+    p.style.width=(Math.random()*9+5)+'px';p.style.height=(Math.random()*9+5)+'px';
+    p.style.borderRadius=Math.random()>.5?'50%':'2px';
+    p.style.animationDuration=(Math.random()*2+1.3)+'s';
+    p.style.animationDelay=(Math.random()*.4)+'s';
+    document.body.appendChild(p);setTimeout(()=>p.remove(),3500);
+  },i*26);
+}
+
+/* ════════ QR ════════ */
+function buildQR(elId, suffix){
+  const el=document.getElementById(elId); el.innerHTML='';
+  const url=location.href.split('?')[0]+'?join='+suffix;
+  try{ new QRCode(el,{text:url,width:148,height:148,colorDark:'#1d3557',colorLight:'#fff',correctLevel:QRCode.CorrectLevel.M}); }
+  catch(e){ el.innerHTML=`<div style="color:#333;padding:10px;font-size:.75rem;text-align:center">QR<br>${url}</div>`; }
+}
+
+/* ════════ COUNTDOWN ════════ */
+function startCountdown(cdId, numId, cb){
+  const ov=document.getElementById(cdId), num=document.getElementById(numId);
+  ov.classList.add('active');
+  let n=3;
+  num.textContent=n;
+  const iv=setInterval(()=>{
+    n--;
+    if(n>0){ num.textContent=n; }
+    else{ clearInterval(iv); ov.classList.remove('active'); cb(); }
+  },900);
+}
+
+/* ════════ HELPERS ════════ */
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function toAr(n){return String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);}
+function esc(s){return String(s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));}
+
+/* ════════ STORAGE EVENT LISTENER ════════ */
+window.addEventListener('storage', e=>{
+  if(e.key===SYNC_KEY && e.newValue){
+    handleSync(JSON.parse(e.newValue));
+  }
+  if(e.key===G1P_KEY && e.newValue && myGame==='g1'){
+    g1Players=JSON.parse(e.newValue);
+    renderG1Chips(); renderG1PlayerStatus();
+  }
+  if(e.key===G2P_KEY && e.newValue && myGame==='g2'){
+    g2Players=JSON.parse(e.newValue);
+    renderG2Chips(); renderG2AnswerBar();
+  }
+});
+
+function handleSync(data){
+  if(data.cmd==='g1start' && myGame==='g1'){
+    document.getElementById('g1-wait').style.display='none';
+    g1Idx=data.idx||0; myG1Score=0; myG1Correct=0;
+    startCountdown('g1-cd','g1-cdnum',()=>{ showG1Game(); renderG1Q(); });
+  }
+  if(data.cmd==='g1next' && myGame==='g1'){
+    // Cancel any local auto-advance in progress
+    if(window._g1AdvTimer) clearTimeout(window._g1AdvTimer);
+    if(window._g1CdIv)    clearInterval(window._g1CdIv);
+    document.getElementById('g1-res-ov').classList.remove('active');
+    g1Idx=data.idx;
+    if(g1Idx>=g1Questions.length){ showG1LB(); }
+    else{ renderG1Q(); }
+  }
+  if(data.cmd==='g1end' && myGame==='g1'){
+    if(window._g1AdvTimer) clearTimeout(window._g1AdvTimer);
+    if(window._g1CdIv)    clearInterval(window._g1CdIv);
+    document.getElementById('g1-res-ov').classList.remove('active');
+    showG1LB();
+  }
+  if(data.cmd==='g2start'){
+    // Only act if player is in game2 waiting room
+    if(myGame==='g2'){
+      // Update questions from localStorage in case qzReload came first
+      const fresh=localStorage.getItem(G2Q_KEY);
+      if(fresh) g2Questions=JSON.parse(fresh);
+      document.getElementById('g2-wait').style.display='none';
+      g2Idx=data.idx||0; myG2Score=0; myG2Correct=0;
+      startCountdown('g2-cd','g2-cdnum',()=>{ showG2Game(); renderG2Q(); });
+    }
+  }
+  if(data.cmd==='g2next' && myGame==='g2'){
+    if(window._g2AdvTimer) clearTimeout(window._g2AdvTimer);
+    g2Idx=data.idx;
+    if(g2Idx>=g2Questions.length){ showG2LB(); }
+    else{ renderG2Q(); }
+  }
+  if(data.cmd==='g2end' && myGame==='g2'){
+    if(window._g2AdvTimer) clearTimeout(window._g2AdvTimer);
+    showG2LB();
+  }
+  if(data.cmd==='g1players'){ g1Players=data.players; renderG1Chips(); renderG1PlayerStatus(); }
+  if(data.cmd==='g2players'){ g2Players=data.players; renderG2Chips(); renderG2AnswerBar(); }
+  if(data.cmd==='qzReload'){
+    // Update questions for any tab in game2
+    if(data.questions) g2Questions=data.questions;
+    if(myGame==='g2' && data.quizName){
+      const nl=document.getElementById('g2-quiz-name-label');
+      const ht=document.getElementById('g2-header-title');
+      if(nl){nl.textContent='📋 '+data.quizName;nl.style.display='';}
+      if(ht) ht.textContent='🏆 '+data.quizName;
+    }
+  }
+}
+
+/* ═══════════════════════════════════
+   ██████  GAME 1
+   ═══════════════════════════════════ */
+
+function initG1Wait(){
+  loadQ(); loadPlayers();
+  myGame='g1';
+  buildQR('g1-qrc','g1');
+  // Show admin start btn if admin
+  document.getElementById('g1-admin-start-btn').style.display = isAdmin?'block':'none';
+  document.getElementById('g1-wait-msg').style.display = isAdmin?'none':'block';
+  renderG1Chips();
+  // restore waiting room visibility
+  document.getElementById('g1-wait').style.display='';
+  document.getElementById('g1-game').style.display='none';
+  document.getElementById('g1-lb').style.display='none';
+}
+
+function g1JoinPlayer(){
+  const inp=document.getElementById('g1-name-inp');
+  const name=inp.value.trim();
+  if(!name){inp.focus();return;}
+  if(g1Players.find(p=>p.name===name)){alert('الاسم موجود مسبقاً');return;}
+  myName=name;
+  g1Players.push({name,score:0,correct:0,answered:false});
+  saveG1P();
+  broadcast({cmd:'g1players',players:g1Players});
+  inp.value='';
+  renderG1Chips();
+}
+
+function renderG1Chips(){
+  const chips=document.getElementById('g1-pchips');
+  const cnt=document.getElementById('g1-pcount');
+  const badge=document.getElementById('g1-player-badge');
+  if(!chips)return;
+  chips.innerHTML='';
+  cnt.textContent=g1Players.length;
+  badge.textContent=g1Players.length+' لاعب';
+  g1Players.forEach(p=>{
+    const s=document.createElement('span');s.className='pchip';
+    s.textContent='🎮 '+p.name;chips.appendChild(s);
+  });
+}
+
+function g1AdminStart(){
+  if(!g1Players.length){alert('يجب انضمام لاعب واحد على الأقل');return;}
+  if(!g1Questions.length){alert('لا توجد أسئلة');return;}
+  // reset all player scores
+  g1Players.forEach(p=>{p.score=0;p.correct=0;p.answered=false;});
+  saveG1P();
+  broadcast({cmd:'g1start',idx:0});
+  // admin also starts
+  myName=myName||'الأدمن';
+  if(!g1Players.find(p=>p.name===myName)){
+    g1Players.push({name:myName,score:0,correct:0,answered:false});
+    saveG1P();
+  }
+  document.getElementById('g1-wait').style.display='none';
+  g1Idx=0; myG1Score=0; myG1Correct=0;
+  startCountdown('g1-cd','g1-cdnum',()=>{ showG1Game(); renderG1Q(); });
+}
+
+function showG1Game(){
+  document.getElementById('g1-game').style.display='';
+  document.getElementById('g1-lb').style.display='none';
+}
+
+function renderG1Q(){
+  if(g1Idx>=g1Questions.length){showG1LB();return;}
+  clearInterval(g1Timer); g1TimeLeft=60;
+
+  const q=g1Questions[g1Idx];
+  g1Answer=q.word;
+  g1Slots=new Array(q.word.length).fill(null);
+  g1UsedTiles=[];
+  const lets=[...q.word];
+  const pool='ابتثجحخدذرزسشصضطظعغفقكلمنهويء'.split('');
+  for(let i=0;i<Math.min(5,Math.max(2,q.word.length));i++) lets.push(pool[Math.floor(Math.random()*pool.length)]);
+  shuffle(lets); g1TileLetters=lets;
+
+  const prog=(g1Idx/g1Questions.length)*100;
+  document.getElementById('g1-pbar').style.width=prog+'%';
+  document.getElementById('g1-score-el').textContent=myG1Score+' نقطة';
+
+  const area=document.getElementById('g1-area');
+  area.innerHTML=`
+    <div class="qctr">سؤال ${g1Idx+1} من ${g1Questions.length}</div>
+    <div class="imgbox">
+      ${q.emoji&&q.emoji.startsWith('http')
+        ?`<img src="${esc(q.emoji)}" alt="صورة" onerror="this.parentElement.innerHTML='<div class=imoji>${esc(q.emoji)}</div>'">`
+        :`<div class="imoji">${q.emoji||'❓'}</div>`}
+    </div>
+    ${q.hint?`<div class="hint">💡 ${esc(q.hint)}</div>`:''}
+    <div id="g1-pstatus" class="players-status"></div>
+    <div class="slots-wrap" id="g1-slots-w"></div>
+    <div class="tiles-wrap" id="g1-tiles-w"></div>
+    <button class="btn-clear" onclick="g1Clear()">🔄 مسح</button>
+  `;
+
+  // Reset header timer display
+  const timerEl=document.getElementById('g1-timer-el');
+  if(timerEl){timerEl.textContent='⏱ 60';timerEl.classList.remove('danger');}
+
+  renderG1PlayerStatus();
+  renderSlots(); renderTiles();
+
+  const me=g1Players.find(p=>p.name===myName);
+  if(me){me.answered=false;saveG1P();broadcast({cmd:'g1players',players:g1Players});}
+
+  // Cancel any lingering advance timers
+  if(window._g1AdvTimer){ clearTimeout(window._g1AdvTimer); window._g1AdvTimer=null; }
+  if(window._g1CdIv){ clearInterval(window._g1CdIv); window._g1CdIv=null; }
+
+  g1Timer=setInterval(()=>{
+    g1TimeLeft--;
+    const el=document.getElementById('g1-timer-el');
+    if(el){el.textContent='⏱ '+g1TimeLeft;el.classList.toggle('danger',g1TimeLeft<=10);}
+    if(g1TimeLeft<=0){clearInterval(g1Timer);g1Check();}
+  },1000);
+}
+
+function renderG1PlayerStatus(){
+  const c=document.getElementById('g1-pstatus'); if(!c)return;
+  c.innerHTML='';
+  g1Players.forEach(p=>{
+    const d=document.createElement('div');
+    d.className='pst-chip '+(p.answered?'answered':'waiting');
+    d.textContent=(p.answered?'✅ ':'⏳ ')+p.name;
+    c.appendChild(d);
+  });
+}
+
+function renderSlots(){
+  const c=document.getElementById('g1-slots-w'); if(!c)return;
+  c.innerHTML='';
+  g1Slots.forEach((s,i)=>{
+    const d=document.createElement('div');
+    d.className='slot'+(s?' filled':'');
+    d.dataset.i=i; d.textContent=s?s.letter:'';
+    d.onclick=()=>g1RemSlot(i); c.appendChild(d);
+  });
+}
+function renderTiles(){
+  const c=document.getElementById('g1-tiles-w'); if(!c)return;
+  c.innerHTML='';
+  g1TileLetters.forEach((lt,i)=>{
+    const d=document.createElement('div');
+    d.className='tile'+(g1UsedTiles.includes(i)?' used':'');
+    d.dataset.ti=i; d.textContent=lt;
+    d.onclick=()=>g1TapTile(i,lt); c.appendChild(d);
+  });
+}
+function g1TapTile(ti,lt){
+  if(g1UsedTiles.includes(ti))return;
+  const ei=g1Slots.findIndex(s=>s===null); if(ei===-1)return;
+  g1Slots[ei]={letter:lt,ti}; g1UsedTiles.push(ti);
+  renderSlots(); renderTiles();
+  if(g1Slots.every(s=>s!==null)) g1Check();
+}
+function g1RemSlot(i){
+  const s=g1Slots[i]; if(!s)return;
+  g1UsedTiles=g1UsedTiles.filter(x=>x!==s.ti);
+  g1Slots[i]=null; renderSlots(); renderTiles();
+}
+function g1Clear(){
+  g1Slots=new Array(g1Answer.length).fill(null);
+  g1UsedTiles=[]; renderSlots(); renderTiles();
+}
+
+function g1Check(){
+  clearInterval(g1Timer);
+  const guess=g1Slots.map(s=>s?s.letter:'').join('');
+  const ok=guess===g1Answer;
+  document.querySelectorAll('.slot').forEach(s=>s.classList.add(ok?'correct':'wrong'));
+
+  // update my player record
+  const me=g1Players.find(p=>p.name===myName);
+  if(me){
+    if(ok){
+      const bonus=Math.floor(g1TimeLeft/10);
+      const pts=10+bonus;
+      myG1Score+=pts; myG1Correct++;
+      me.score=myG1Score; me.correct=myG1Correct;
+    }
+    me.answered=true;
+    saveG1P();
+    broadcast({cmd:'g1players',players:g1Players});
+  }
+  document.getElementById('g1-score-el').textContent=myG1Score+' نقطة';
+
+  // show result overlay
+  const ov=document.getElementById('g1-res-ov');
+  document.getElementById('g1-res-icon').textContent=ok?'🎉':'❌';
+  document.getElementById('g1-res-title').textContent=ok?'أحسنت! 🌟':'للأسف!';
+  document.getElementById('g1-res-msg').textContent='الإجابة: '+g1Answer;
+  if(ok){
+    const b2=Math.floor(g1TimeLeft/10); const p2=10+b2;
+    document.getElementById('g1-res-score').textContent='+'+p2+' نقطة 🏆';
+  } else {
+    document.getElementById('g1-res-score').textContent='';
+  }
+  if(ok) confetti();
+
+  const isLast=g1Idx>=g1Questions.length-1;
+  const btn=document.getElementById('g1-res-btn');
+  btn.disabled=false; btn.style.opacity='1';
+
+  // Auto-advance after 2.5s — admin broadcasts sync, all tabs auto-move
+  let cd2=3;
+  btn.textContent=(isLast?'🏁 انتهت الأسئلة...':'السؤال التالي خلال '+cd2+'...');
+  if(window._g1CdIv) clearInterval(window._g1CdIv);
+  if(window._g1AdvTimer) clearTimeout(window._g1AdvTimer);
+
+  window._g1CdIv=setInterval(()=>{
+    cd2--;
+    if(cd2>0) btn.textContent=(isLast?'🏁 انتهت الأسئلة...':'السؤال التالي خلال '+cd2+'...');
+    else clearInterval(window._g1CdIv);
+  },1000);
+
+  window._g1AdvTimer=setTimeout(()=>{
+    clearInterval(window._g1CdIv);
+    ov.classList.remove('active');
+    if(isLast){
+      if(isAdmin) broadcast({cmd:'g1end'});
+      showG1LB();
+    } else {
+      g1Idx++;
+      if(isAdmin) broadcast({cmd:'g1next',idx:g1Idx});
+      renderG1Q();
+    }
+  },2500);
+
+  ov.classList.add('active');
+}
+
+function showG1LB(){
+  clearInterval(g1Timer);
+  document.getElementById('g1-game').style.display='none';
+  document.getElementById('g1-res-ov').classList.remove('active');
+  document.getElementById('g1-lb').style.display='';
+  loadPlayers();
+  const sorted=[...g1Players].sort((a,b)=>(b.score||0)-(a.score||0));
+  renderLB('g1-podium','g1-lbfull',sorted,'score','correct');
+  confetti();
+}
+function g1BackToWait(){
+  document.getElementById('g1-lb').style.display='none';
+  g1Players=[]; saveG1P();
+  myName=''; myG1Score=0; myG1Correct=0;
+  initG1Wait();
+}
+
+/* ═══════════════════════════════════
+   ██████  GAME 2
+   ═══════════════════════════════════ */
+
+function initG2Wait(){
+  loadQ(); loadPlayers();
+  myGame='g2';
+  buildQR('g2-qrc','g2');
+  renderG2Chips();
+  document.getElementById('g2-wait').style.display='';
+  document.getElementById('g2-game').style.display='none';
+  document.getElementById('g2-lb').style.display='none';
+  document.getElementById('g2-start-section').style.display='none';
+  document.getElementById('g2-wait-msg').style.display='';
+
+  // Show quiz name in header
+  loadQuizzes();
+  const selId   = sessionStorage.getItem('selectedQuizId');
+  const selName = sessionStorage.getItem('selectedQuizName');
+  const activeId  = getActiveQuizId();
+  const activeQz  = activeId ? quizzes.find(q=>q.id===activeId) : null;
+  const displayName = selName || (activeQz ? activeQz.name : null);
+
+  if(selId){
+    const selQz=quizzes.find(q=>q.id===selId);
+    if(selQz && selQz.questions.length) g2Questions=JSON.parse(JSON.stringify(selQz.questions));
+  }
+
+  const nameLabel = document.getElementById('g2-quiz-name-label');
+  const headerTitle = document.getElementById('g2-header-title');
+  if(displayName){
+    nameLabel.textContent='📋 '+displayName;
+    nameLabel.style.display='';
+    headerTitle.textContent='🏆 '+displayName;
+  } else {
+    nameLabel.style.display='none';
+    headerTitle.textContent='🏆 مسابقة معلومات';
+  }
+
+  // Populate quiz selector dropdown
+  const sel = document.getElementById('g2-quiz-sel');
+  sel.innerHTML='<option value="">— اختر المسابقة —</option>';
+  quizzes.forEach(qz=>{
+    const opt=document.createElement('option');
+    opt.value=qz.id;
+    opt.textContent=qz.name+' ('+qz.questions.length+' سؤال)'+(qz.id===activeId?' ⚡':'');
+    // pre-select if came from landing button
+    if(qz.id===selId) opt.selected=true;
+    sel.appendChild(opt);
+  });
+  // If no quizzes, add default option
+  if(!quizzes.length){
+    sel.innerHTML='<option value="default">المسابقة الافتراضية</option>';
+  }
+}
+
+function g2JoinPlayer(){
+  const inp=document.getElementById('g2-name-inp');
+  const name=inp.value.trim();
+  if(!name){inp.focus();return;}
+  if(g2Players.find(p=>p.name===name)){alert('الاسم موجود مسبقاً');return;}
+  myName=name;
+  g2Players.push({name,score:0,correct:0,answered:false});
+  saveG2P();
+  broadcast({cmd:'g2players',players:g2Players});
+  inp.value='';
+  renderG2Chips();
+  // Show start section for this player after joining
+  document.getElementById('g2-start-section').style.display='';
+  document.getElementById('g2-wait-msg').style.display='none';
+}
+
+function renderG2Chips(){
+  const chips=document.getElementById('g2-pchips');
+  const cnt=document.getElementById('g2-pcount');
+  const badge=document.getElementById('g2-player-badge');
+  if(!chips)return;
+  chips.innerHTML='';
+  cnt.textContent=g2Players.length;
+  badge.textContent=g2Players.length+' لاعب';
+  g2Players.forEach(p=>{
+    const s=document.createElement('span');s.className='pchip';
+    s.textContent='🎮 '+p.name;chips.appendChild(s);
+  });
+}
+
+function g2StartFromSelector(){
+  if(!myName){ alert('انضم أولاً بإدخال اسمك'); return; }
+  const sel=document.getElementById('g2-quiz-sel');
+  const qzId=sel.value;
+
+  // Load the selected quiz questions
+  if(qzId && qzId!=='default'){
+    const qz=quizzes.find(q=>q.id===qzId);
+    if(qz && qz.questions.length){
+      g2Questions=JSON.parse(JSON.stringify(qz.questions));
+      saveG2Q();
+      // Update header name
+      const ht=document.getElementById('g2-header-title');
+      const nl=document.getElementById('g2-quiz-name-label');
+      if(ht) ht.textContent='🏆 '+qz.name;
+      if(nl){nl.textContent='📋 '+qz.name;nl.style.display='';}
+    } else {
+      alert('هذه المسابقة لا تحتوي أسئلة!'); return;
+    }
+  }
+
+  if(!g2Questions.length){ alert('لا توجد أسئلة في هذه المسابقة'); return; }
+  if(!g2Players.length){ alert('انضم أولاً'); return; }
+
+  g2Players.forEach(p=>{p.score=0;p.correct=0;p.answered=false;});
+  saveG2P();
+  broadcast({cmd:'g2start',idx:0});
+  document.getElementById('g2-wait').style.display='none';
+  g2Idx=0; myG2Score=0; myG2Correct=0;
+  startCountdown('g2-cd','g2-cdnum',()=>{ showG2Game(); renderG2Q(); });
+}
+
+function g2AdminStart(){
+  g2StartFromSelector();
+}
+
+function showG2Game(){
+  document.getElementById('g2-game').style.display='';
+  document.getElementById('g2-lb').style.display='none';
+}
+
+function renderG2Q(){
+  if(g2Idx>=g2Questions.length){showG2LB();return;}
+
+  // Cancel any pending advance timer from previous question
+  if(window._g2AdvTimer){ clearTimeout(window._g2AdvTimer); window._g2AdvTimer=null; }
+  clearInterval(g2Timer);
+  g2TimeLeft=20; g2AnsweredThisQ=false;
+
+  g2Players.forEach(p=>p.answered=false);
+  saveG2P(); broadcast({cmd:'g2players',players:g2Players});
+
+  const q=g2Questions[g2Idx];
+  document.getElementById('g2-q-counter').textContent=`سؤال ${g2Idx+1}/${g2Questions.length}`;
+  document.getElementById('g2-qnum').textContent=toAr(g2Idx+1);
+  document.getElementById('g2-qtext').textContent=q.q;
+  document.getElementById('g2-ans-status').textContent='';
+  document.getElementById('g2-score-el').textContent=myG2Score+' نقطة';
+
+  const grid=document.getElementById('g2-ans-grid');
+  grid.innerHTML='';
+  const labs=['أ','ب','ج','د'];
+  q.opts.forEach((opt,i)=>{
+    const b=document.createElement('button');
+    b.className='ans-btn';
+    b.innerHTML=`<span style="display:block;font-size:.7rem;opacity:.72;margin-bottom:2px">${labs[i]}</span>${esc(opt)}`;
+    b.onclick=()=>g2Pick(i,b);
+    grid.appendChild(b);
+  });
+
+  renderG2AnswerBar();
+  updTimerUI(g2TimeLeft);
+
+  // Start countdown — runs on EVERY tab independently
+  g2Timer=setInterval(()=>{
+    g2TimeLeft--;
+    updTimerUI(g2TimeLeft);
+    if(g2TimeLeft<=0){
+      clearInterval(g2Timer);
+      g2TimeUp();
+    }
+  },1000);
+}
+
+function updTimerUI(v){
+  const n=document.getElementById('g2-tnum'), t=document.getElementById('g2-timer-text'), c=document.getElementById('g2-tcircle');
+  const circum=176;
+  if(n)n.textContent=v;
+  if(t){t.textContent=v;t.classList.toggle('danger',v<=5);}
+  if(c){
+    c.style.strokeDashoffset=circum-(v/20)*circum;
+    c.style.stroke=v<=5?'#e63946':v<=10?'#a8dadc':'#a8dadc';
+  }
+}
+
+function renderG2AnswerBar(){
+  const bar=document.getElementById('g2-ans-bar'); if(!bar)return;
+  bar.innerHTML='';
+  g2Players.forEach(p=>{
+    const d=document.createElement('div');
+    d.className='ab-dot'+(p.answered?' done':'');
+    d.title=p.name;
+    bar.appendChild(d);
+  });
+}
+
+function g2Pick(idx, btnEl){
+  if(g2AnsweredThisQ) return;
+  g2AnsweredThisQ=true;
+  clearInterval(g2Timer);
+  document.querySelectorAll('.ans-btn').forEach(b=>b.disabled=true);
+
+  const q=g2Questions[g2Idx];
+  const ok=idx===q.correct;
+  if(ok){
+    const bonus=Math.ceil(g2TimeLeft/4);
+    const pts=10+bonus;
+    myG2Score+=pts; myG2Correct++;
+    document.getElementById('g2-ans-status').textContent='✅ إجابة صحيحة! +'+pts+' نقطة';
+    confetti();
+  } else {
+    document.getElementById('g2-ans-status').textContent='❌ إجابة خاطئة';
+  }
+
+  document.querySelectorAll('.ans-btn').forEach((b,i)=>{
+    if(i===q.correct) b.classList.add('correct-ans');
+    else if(i===idx) b.classList.add('wrong-ans');
+  });
+  document.getElementById('g2-score-el').textContent=myG2Score+' نقطة';
+
+  const me=g2Players.find(p=>p.name===myName);
+  if(me){me.answered=true;me.score=myG2Score;me.correct=myG2Correct;saveG2P();broadcast({cmd:'g2players',players:g2Players});}
+
+  // Every tab auto-advances after 2.5s — admin also broadcasts for sync
+  g2ScheduleAdvance(2500);
+}
+
+function g2TimeUp(){
+  if(g2AnsweredThisQ) return;
+  g2AnsweredThisQ=true;
+  clearInterval(g2Timer);
+  document.querySelectorAll('.ans-btn').forEach(b=>b.disabled=true);
+  const q=g2Questions[g2Idx];
+  document.querySelectorAll('.ans-btn').forEach((b,i)=>{ if(i===q.correct) b.classList.add('correct-ans'); });
+  document.getElementById('g2-ans-status').textContent='⏰ انتهى الوقت!';
+  const me=g2Players.find(p=>p.name===myName);
+  if(me){me.answered=true;saveG2P();broadcast({cmd:'g2players',players:g2Players});}
+  g2ScheduleAdvance(2500);
+}
+
+function g2ScheduleAdvance(delay){
+  if(window._g2AdvTimer) clearTimeout(window._g2AdvTimer);
+  // Show countdown on status
+  let cd=Math.ceil(delay/1000);
+  const statusEl=document.getElementById('g2-ans-status');
+  const origTxt=statusEl.textContent;
+  statusEl.textContent=origTxt+' — التالي خلال '+cd+'...';
+  const cdIv=setInterval(()=>{
+    cd--;
+    if(cd>0) statusEl.textContent=origTxt+' — التالي خلال '+cd+'...';
+    else clearInterval(cdIv);
+  },1000);
+
+  window._g2AdvTimer=setTimeout(()=>{
+    clearInterval(cdIv);
+    // Admin broadcasts advance so other tabs stay in sync
+    if(isAdmin){
+      g2Idx++;
+      if(g2Idx>=g2Questions.length){ broadcast({cmd:'g2end'}); showG2LB(); }
+      else { broadcast({cmd:'g2next',idx:g2Idx}); renderG2Q(); }
+    } else {
+      // Non-admin tabs advance locally on their own timer
+      g2Idx++;
+      if(g2Idx>=g2Questions.length){ showG2LB(); }
+      else { renderG2Q(); }
+    }
+  }, delay);
+}
+
+function showG2LB(){
+  clearInterval(g2Timer);
+  document.getElementById('g2-game').style.display='none';
+  document.getElementById('g2-lb').style.display='';
+  loadPlayers();
+  const sorted=[...g2Players].sort((a,b)=>(b.score||0)-(a.score||0));
+  renderLB('g2-podium','g2-lbfull',sorted,'score','correct');
+}
+function g2BackToWait(){
+  document.getElementById('g2-lb').style.display='none';
+  g2Players=[]; saveG2P();
+  myName=''; myG2Score=0; myG2Correct=0;
+  showPage('landing');
+}
+
+/* ════════ SHARED LEADERBOARD RENDERER ════════ */
+function renderLB(podId, fullId, sorted, scoreKey, corrKey){
+  // Podium: order 2nd,1st,3rd
+  const podEl=document.getElementById(podId);
+  podEl.innerHTML='';
+  const podOrder=[sorted[1],sorted[0],sorted[2]];
+  const icons=['🥈','🥇','🥉'];
+  const heights=[76,115,56];
+  podOrder.forEach((p,i)=>{
+    if(!p)return;
+    const el=document.createElement('div');
+    el.className='pod-item';
+    el.innerHTML=`<div class="pod-av">${icons[i]}</div><div class="pod-name">${esc(p.name)}</div><div class="pod-sc">${p[scoreKey]||0} نقطة</div><div class="pod-blk" style="height:${heights[i]}px">${icons[i]}</div>`;
+    podEl.appendChild(el);
+  });
+
+  // Full list — ALL players
+  const fullEl=document.getElementById(fullId);
+  fullEl.innerHTML='';
+  const rics=['🥇','🥈','🥉'];
+  sorted.forEach((p,i)=>{
+    const row=document.createElement('div');
+    row.className='lb-row'+(i<3?' top3':'');
+    row.innerHTML=`<div class="lb-rank">${rics[i]||(i+1)}</div><div class="lb-name">${esc(p.name)}</div><span class="lb-corr">${p[corrKey]||0} ✅</span><div class="lb-sc">${p[scoreKey]||0}</div>`;
+    fullEl.appendChild(row);
+  });
+}
+
+/* ════════ ADMIN ════════ */
+function initAdmin(){
+  loadQ(); loadPlayers();
+  const auth=sessionStorage.getItem('eid_adm');
+  if(auth==='1'){ isAdmin=true; showAdmDash(); }
+}
+function chkPin(){
+  const v=document.getElementById('pin-inp').value;
+  const err=document.getElementById('pin-err');
+  if(v===PIN){ sessionStorage.setItem('eid_adm','1'); isAdmin=true; err.classList.remove('v'); showAdmDash(); }
+  else{ err.classList.add('v'); document.getElementById('pin-inp').value=''; }
+}
+function showAdmDash(){
+  document.getElementById('adm-pin-scr').style.display='none';
+  document.getElementById('adm-dash').style.display='';
+  renderAdmG1(); renderStats(); initQzPanel();
+}
+function swTab(e,name){
+  document.querySelectorAll('.adm-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.adm-panel').forEach(p=>p.classList.remove('active'));
+  e.target.classList.add('active');
+  document.getElementById('adm-'+name).classList.add('active');
+  if(name==='quizzes') initQzPanel();
+  if(name==='ctrl'){ loadQuizzes(); populateCtrlQuizSel(); renderStats(); }
+}
+
+function admAddG1(){
+  const w=document.getElementById('ag1-word').value.trim();
+  const h=document.getElementById('ag1-hint').value.trim();
+  const em=document.getElementById('ag1-emoji').value.trim();
+  if(!w){alert('أدخل الكلمة');return;}
+  g1Questions.push({word:w,hint:h,emoji:em||'❓'});
+  saveG1Q();
+  ['ag1-word','ag1-hint','ag1-emoji'].forEach(id=>document.getElementById(id).value='');
+  renderAdmG1(); showSts('✅ تمت الإضافة');
+}
+function renderAdmG1(){
+  const l=document.getElementById('adm-g1list');l.innerHTML='';
+  g1Questions.forEach((q,i)=>{
+    const d=document.createElement('div');d.className='adm-qi';
+    d.innerHTML=`<div class="adm-qt">${esc(q.emoji||'')} ${esc(q.word)}${q.hint?' — '+esc(q.hint):''}</div><button class="btn-del" onclick="dG1(${i})">حذف</button>`;
+    l.appendChild(d);
+  });
+}
+function dG1(i){if(!confirm('حذف؟'))return;g1Questions.splice(i,1);saveG1Q();renderAdmG1();showSts('✅ تم الحذف');}
+
+function admAddG2(){
+  const q=document.getElementById('ag2-q').value.trim();
+  const o1=document.getElementById('ag2-o1').value.trim();
+  const o2=document.getElementById('ag2-o2').value.trim();
+  const o3=document.getElementById('ag2-o3').value.trim();
+  const o4=document.getElementById('ag2-o4').value.trim();
+  const c=parseInt(document.getElementById('ag2-correct').value);
+  if(!q||!o1||!o2||!o3||!o4){alert('أكمل جميع الحقول');return;}
+  g2Questions.push({q,opts:[o1,o2,o3,o4],correct:c});
+  saveG2Q();
+  ['ag2-q','ag2-o1','ag2-o2','ag2-o3','ag2-o4'].forEach(id=>document.getElementById(id).value='');
+  renderAdmG2(); showSts('✅ تمت الإضافة');
+}
+function renderAdmG2(){
+  const l=document.getElementById('adm-g2list');l.innerHTML='';
+  g2Questions.forEach((q,i)=>{
+    const d=document.createElement('div');d.className='adm-qi';
+    d.innerHTML=`<div class="adm-qt">${esc(q.q)} <span style="color:var(--gold);font-size:.76rem">[✅ ${esc(q.opts[q.correct])}]</span></div><button class="btn-del" onclick="dG2(${i})">حذف</button>`;
+    l.appendChild(d);
+  });
+}
+function dG2(i){if(!confirm('حذف؟'))return;g2Questions.splice(i,1);saveG2Q();renderAdmG2();showSts('✅ تم الحذف');}
+
+function admStartG1(){
+  // From admin panel, trigger game1 start
+  loadPlayers();
+  if(!g1Players.length){alert('لا يوجد لاعبون في لعبة الحروف');return;}
+  g1Players.forEach(p=>{p.score=0;p.correct=0;p.answered=false;});
+  saveG1P();
+  broadcast({cmd:'g1start',idx:0});
+  showSts('✅ تم إرسال أمر البدء للعبة الحروف');
+}
+function admStartG2(){
+  loadQuizzes();
+
+  // Get selected quiz from ctrl selector
+  const sel=document.getElementById('ctrl-quiz-sel');
+  const qzId=sel?sel.value:'';
+
+  if(!qzId){ showSts('❌ اختر مسابقة أولاً من القائمة'); return; }
+
+  const qz=quizzes.find(q=>q.id===qzId);
+  if(!qz||!qz.questions.length){ showSts('❌ هذه المسابقة لا تحتوي أسئلة'); return; }
+
+  // Load & activate the selected quiz
+  g2Questions=JSON.parse(JSON.stringify(qz.questions));
+  saveG2Q();
+  setActiveQuizId(qzId);
+
+  // Reset all player scores
+  loadPlayers();
+  g2Players.forEach(p=>{p.score=0;p.correct=0;p.answered=false;});
+  saveG2P();
+
+  // Broadcast: first push the quiz questions, then start
+  broadcast({cmd:'qzReload', questions:g2Questions, quizName:qz.name});
+  setTimeout(()=>{
+    broadcast({cmd:'g2start',idx:0});
+  }, 300);
+
+  showSts('🚀 بدأت مسابقة: '+qz.name);
+}
+function admResetG1(){
+  if(!confirm('إعادة تعيين؟'))return;
+  localStorage.removeItem(G1Q_KEY);localStorage.removeItem(G1P_KEY);
+  loadQ();loadPlayers();renderAdmG1();showSts('✅ تم الإعادة');
+}
+function admResetG2(){
+  if(!confirm('إعادة تعيين؟'))return;
+  localStorage.removeItem(G2Q_KEY);localStorage.removeItem(G2P_KEY);
+  loadQ();loadPlayers();renderAdmG2();showSts('✅ تم الإعادة');
+}
+function admResetAll(){
+  if(!confirm('⚠️ مسح كل البيانات؟'))return;
+  [G1Q_KEY,G2Q_KEY,G1P_KEY,G2P_KEY,SYNC_KEY].forEach(k=>localStorage.removeItem(k));
+  loadQ();loadPlayers();renderAdmG1();renderAdmG2();renderStats();showSts('✅ تم المسح الكامل');
+}
+function renderStats(){
+  const p=document.getElementById('adm-stats');if(!p)return;
+  loadQuizzes();
+  const activeId=getActiveQuizId();
+  const activeQz=quizzes.find(q=>q.id===activeId);
+  p.innerHTML=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">${[
+    ['أسئلة الحروف',g1Questions.length],
+    ['المسابقات المحفوظة',quizzes.length],
+    ['لاعبو الحروف',g1Players.length],['لاعبو المسابقة',g2Players.length]
+  ].map(([lb,v])=>`<div style="text-align:center;padding:12px;background:rgba(69,123,157,.14);border-radius:10px;border:1px solid rgba(168,218,220,.2)"><div style="font-size:1.75rem;font-weight:900;color:var(--punch-red)">${v}</div><div style="color:rgba(241,250,238,.62);font-size:.82rem">${lb}</div></div>`).join('')}</div>
+  ${activeQz?`<div style="margin-top:12px;padding:10px 14px;background:rgba(230,57,70,.1);border:1px solid var(--punch-red);border-radius:10px;font-size:.85rem;color:var(--frosted-blue);font-weight:700">⚡ المسابقة المفعّلة: ${esc(activeQz.name)} (${activeQz.questions.length} سؤال)</div>`:''}`;
+
+  // populate ctrl quiz selector
+  populateCtrlQuizSel();
+}
+
+function populateCtrlQuizSel(){
+  const sel=document.getElementById('ctrl-quiz-sel');
+  if(!sel) return;
+  const activeId=getActiveQuizId();
+  sel.innerHTML='<option value="">— اختر المسابقة —</option>';
+  quizzes.forEach(qz=>{
+    const opt=document.createElement('option');
+    opt.value=qz.id;
+    opt.textContent=(qz.id===activeId?'⚡ ':'')+qz.name+' ('+qz.questions.length+' سؤال)';
+    if(qz.id===activeId) opt.selected=true;
+    sel.appendChild(opt);
+  });
+  // trigger preview update
+  ctrlQuizSelChange();
+}
+
+function ctrlQuizSelChange(){
+  const sel=document.getElementById('ctrl-quiz-sel');
+  const preview=document.getElementById('ctrl-quiz-preview');
+  if(!sel||!preview) return;
+  const qzId=sel.value;
+  if(!qzId){ preview.style.display='none'; return; }
+  const qz=quizzes.find(q=>q.id===qzId);
+  if(!qz){ preview.style.display='none'; return; }
+  const activeId=getActiveQuizId();
+  preview.style.display='';
+  preview.innerHTML=`
+    <strong style="color:var(--honeydew)">${esc(qz.name)}</strong>
+    <span style="color:rgba(241,250,238,.5);margin-right:8px">${qz.questions.length} سؤال</span>
+    ${qz.id===activeId?'<span style="background:var(--punch-red);color:#fff;font-size:.68rem;padding:2px 8px;border-radius:8px;font-weight:800">⚡ مفعّلة حالياً</span>':''}
+  `;
+}
+function showSts(m){const e=document.getElementById('adm-status');e.textContent=m;e.classList.add('v');setTimeout(()=>e.classList.remove('v'),2800);}
+
+/* ════════════════════════════════════
+   ██████  QUIZ MANAGER
+   ════════════════════════════════════ */
+
+function loadQuizzes(){
+  const raw=localStorage.getItem(QZ_KEY);
+  quizzes=raw?JSON.parse(raw):[];
+}
+function saveQuizzes(){ localStorage.setItem(QZ_KEY,JSON.stringify(quizzes)); }
+function getActiveQuizId(){ return localStorage.getItem(QZ_ACTIVE)||null; }
+function setActiveQuizId(id){ localStorage.setItem(QZ_ACTIVE,id); }
+function qzById(id){ return quizzes.find(q=>q.id===id); }
+function qzGenId(){ return 'qz_'+Date.now()+'_'+Math.floor(Math.random()*9999); }
+
+function initQzPanel(){
+  loadQuizzes();
+  qzRenderList();
+  if(qzCurrentId && qzById(qzCurrentId)){
+    qzOpenEditor(qzCurrentId);
+  }
+}
+
+/* render the quiz cards list */
+function qzRenderList(){
+  const wrap=document.getElementById('qz-list-wrap');
+  if(!wrap) return;
+  if(!quizzes.length){
+    wrap.innerHTML='<div style="text-align:center;color:rgba(241,250,238,.38);font-size:.88rem;padding:16px">لا توجد مسابقات بعد — أنشئ واحدة أعلاه</div>';
+    return;
+  }
+  const activeId=getActiveQuizId();
+  wrap.innerHTML='';
+  quizzes.forEach(qz=>{
+    const isActive=qz.id===activeId;
+    const card=document.createElement('div');
+    card.className='adm-qi';
+    card.style.cursor='pointer';
+    card.style.background=qz.id===qzCurrentId?'rgba(230,57,70,.12)':'rgba(255,255,255,.04)';
+    card.style.borderColor=qz.id===qzCurrentId?'var(--punch-red)':'rgba(168,218,220,.15)';
+    card.innerHTML=`
+      <div style="flex:1">
+        <div style="font-weight:800;color:var(--honeydew);font-size:.95rem">
+          ${isActive?'<span style="background:var(--punch-red);color:#fff;font-size:.68rem;padding:2px 7px;border-radius:8px;margin-left:6px">⚡ مفعّلة</span>':''}
+          ${esc(qz.name)}
+        </div>
+        <div style="font-size:.78rem;color:rgba(241,250,238,.45);margin-top:3px">${qz.questions.length} سؤال</div>
+      </div>
+      <button class="btn-adm-add" onclick="qzOpenEditor('${qz.id}')" style="padding:6px 13px;font-size:.82rem;white-space:nowrap">✏️ تعديل</button>
+    `;
+    wrap.appendChild(card);
+  });
+}
+
+/* open a quiz in the editor */
+function qzOpenEditor(id){
+  qzCurrentId=id;
+  const qz=qzById(id);
+  if(!qz) return;
+  document.getElementById('qz-editor').style.display='';
+  document.getElementById('qz-rename-inp').value=qz.name;
+  const activeId=getActiveQuizId();
+  const lbl=document.getElementById('qz-active-label');
+  if(activeId===id){
+    lbl.textContent='✅ مفعّلة حالياً للعب';
+    lbl.style.color='var(--frosted-blue)';
+  } else {
+    lbl.textContent='⬜ غير مفعّلة للعب';
+    lbl.style.color='rgba(241,250,238,.45)';
+  }
+  qzRenderList(); // refresh to show selection
+  qzRenderQuestions(qz);
+  // scroll editor into view
+  document.getElementById('qz-editor').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* create new quiz */
+function qzNewQuiz(){
+  const inp=document.getElementById('qz-new-name');
+  const name=inp.value.trim();
+  if(!name){ inp.focus(); inp.style.borderColor='var(--punch-red)'; setTimeout(()=>inp.style.borderColor='',1500); return; }
+  const qz={id:qzGenId(), name, questions:[]};
+  quizzes.push(qz);
+  saveQuizzes();
+  inp.value='';
+  qzRenderList();
+  qzOpenEditor(qz.id);
+  showSts('✅ تم إنشاء: '+name);
+}
+
+/* rename current quiz */
+function qzRenameQuiz(){
+  if(!qzCurrentId) return;
+  const name=document.getElementById('qz-rename-inp').value.trim();
+  if(!name){ alert('أدخل اسماً'); return; }
+  qzById(qzCurrentId).name=name;
+  saveQuizzes();
+  qzRenderList();
+  showSts('✅ تم تغيير الاسم');
+}
+
+/* delete current quiz */
+function qzDeleteQuiz(){
+  if(!qzCurrentId) return;
+  const qz=qzById(qzCurrentId);
+  if(!confirm('حذف "'+qz.name+'"؟')) return;
+  quizzes=quizzes.filter(q=>q.id!==qzCurrentId);
+  if(getActiveQuizId()===qzCurrentId) localStorage.removeItem(QZ_ACTIVE);
+  qzCurrentId=null;
+  saveQuizzes();
+  document.getElementById('qz-editor').style.display='none';
+  qzRenderList();
+  showSts('✅ تم الحذف');
+}
+
+/* activate quiz for gameplay */
+function qzSetActive(){
+  if(!qzCurrentId) return;
+  const qz=qzById(qzCurrentId);
+  if(!qz.questions.length){ alert('أضف أسئلة أولاً'); return; }
+  setActiveQuizId(qzCurrentId);
+  g2Questions=JSON.parse(JSON.stringify(qz.questions));
+  saveG2Q();
+  broadcast({cmd:'qzReload', questions:g2Questions, quizName:qz.name});
+  qzRenderList();
+  qzOpenEditor(qzCurrentId);
+  renderLandingQuizBtns(); // refresh landing page buttons
+  showSts('⚡ تم تفعيل "'+qz.name+'"');
+}
+
+/* add question to current quiz */
+function qzAddQuestion(){
+  if(!qzCurrentId){ showSts('❌ اختر مسابقة أولاً'); return; }
+  const q =document.getElementById('qz-q').value.trim();
+  const o1=document.getElementById('qz-o1').value.trim();
+  const o2=document.getElementById('qz-o2').value.trim();
+  const o3=document.getElementById('qz-o3').value.trim();
+  const o4=document.getElementById('qz-o4').value.trim();
+  const c =parseInt(document.getElementById('qz-correct').value);
+  if(!q||!o1||!o2||!o3||!o4){ showSts('❌ أكمل جميع الحقول'); return; }
+  const qz=qzById(qzCurrentId);
+  qz.questions.push({q,opts:[o1,o2,o3,o4],correct:c});
+  saveQuizzes();
+  if(getActiveQuizId()===qzCurrentId){ g2Questions=JSON.parse(JSON.stringify(qz.questions)); saveG2Q(); }
+  ['qz-q','qz-o1','qz-o2','qz-o3','qz-o4'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('qz-correct').value='0';
+  qzRenderList();
+  qzRenderQuestions(qz);
+  showSts('✅ تمت الإضافة ('+qz.questions.length+' سؤال)');
+}
+
+/* render questions in editor */
+function qzRenderQuestions(qz){
+  const list=document.getElementById('qz-qlist');
+  if(!list) return;
+  if(!qz.questions.length){
+    list.innerHTML='<div style="text-align:center;color:rgba(241,250,238,.38);font-size:.85rem;padding:14px">لا توجد أسئلة — أضف من الأعلى</div>';
+    return;
+  }
+  const labs=['أ','ب','ج','د'];
+  list.innerHTML='';
+  qz.questions.forEach((item,i)=>{
+    const d=document.createElement('div');
+    d.className='adm-qi';
+    d.style.flexDirection='column';
+    d.style.alignItems='stretch';
+    d.innerHTML=`
+      <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
+        <span style="color:var(--frosted-blue);font-weight:900;font-size:.88rem;flex-shrink:0">${i+1}.</span>
+        <input class="adm-inp" id="qzq-q-${i}" value="${esc(item.q)}" style="flex:1;margin-bottom:0;font-size:.88rem"/>
+        <button class="btn-del" onclick="qzDelQ(${i})" style="flex-shrink:0">🗑</button>
+      </div>
+      <div class="opts-grid" style="margin-bottom:6px">
+        ${[0,1,2,3].map(j=>`
+          <input class="opt-inp" id="qzq-o${j}-${i}" value="${esc(item.opts[j])}"
+            style="${item.correct===j?'border-color:var(--frosted-blue);background:rgba(69,123,157,.2)':''}"
+            placeholder="الخيار ${labs[j]}"/>
+        `).join('')}
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <select class="cor-sel" id="qzq-cor-${i}" onchange="qzMarkCorrect(${i},this.value)" style="flex:1;padding:7px 10px;font-size:.82rem;margin-bottom:0">
+          ${[0,1,2,3].map(j=>`<option value="${j}"${item.correct===j?' selected':''}>✅ الصحيحة: الخيار ${labs[j]}</option>`).join('')}
+        </select>
+        <button class="btn-save-q" onclick="qzSaveQ(${i})">💾 حفظ</button>
+      </div>
+    `;
+    list.appendChild(d);
+  });
+}
+
+/* change correct answer */
+function qzMarkCorrect(qi, val){
+  const qz=qzById(qzCurrentId); if(!qz) return;
+  qz.questions[qi].correct=parseInt(val);
+  saveQuizzes();
+  if(getActiveQuizId()===qzCurrentId){ g2Questions=JSON.parse(JSON.stringify(qz.questions)); saveG2Q(); }
+  // update option highlight
+  const labs=['أ','ب','ج','د'];
+  [0,1,2,3].forEach(j=>{
+    const el=document.getElementById('qzq-o'+j+'-'+qi);
+    if(!el) return;
+    el.style.borderColor=j===parseInt(val)?'var(--frosted-blue)':'';
+    el.style.background=j===parseInt(val)?'rgba(69,123,157,.2)':'';
+  });
+}
+
+/* save edited question */
+function qzSaveQ(qi){
+  const qz=qzById(qzCurrentId); if(!qz) return;
+  const newQ=document.getElementById('qzq-q-'+qi)?.value.trim();
+  const newO=[0,1,2,3].map(j=>document.getElementById('qzq-o'+j+'-'+qi)?.value.trim());
+  if(!newQ||newO.some(o=>!o)){ showSts('❌ الحقول لا يمكن أن تكون فارغة'); return; }
+  qz.questions[qi].q=newQ;
+  qz.questions[qi].opts=newO;
+  saveQuizzes();
+  if(getActiveQuizId()===qzCurrentId){ g2Questions=JSON.parse(JSON.stringify(qz.questions)); saveG2Q(); }
+  showSts('✅ تم حفظ السؤال '+(qi+1));
+}
+
+/* delete question */
+function qzDelQ(qi){
+  if(!confirm('حذف هذا السؤال؟')) return;
+  const qz=qzById(qzCurrentId); if(!qz) return;
+  qz.questions.splice(qi,1);
+  saveQuizzes();
+  if(getActiveQuizId()===qzCurrentId){ g2Questions=JSON.parse(JSON.stringify(qz.questions)); saveG2Q(); }
+  qzRenderList();
+  qzRenderQuestions(qz);
+  showSts('✅ تم الحذف');
+}
+
+/* ════════ INIT ════════ */
+document.addEventListener('DOMContentLoaded',()=>{
+  loadQ(); loadPlayers();
+  initFstars();
+  renderLandingQuizBtns();
+
+  const params=new URLSearchParams(location.search);
+  const join=params.get('join');
+  if(join==='g1') showPage('game1');
+  else if(join==='g2') showPage('game2');
+
+  if(sessionStorage.getItem('eid_adm')==='1') isAdmin=true;
+});
+</script>
+</body>
+</html>
